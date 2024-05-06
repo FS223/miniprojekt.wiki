@@ -1,17 +1,25 @@
-# Einleitung
-Beschreibe den Zweck und die Ziele des Projekts kurz.
+Mini-Pflichtenheft: [Name des Projekts/Gruppe]
+1. Problemstellung und Anforderungen
+Problemstellung:
+[Hier beschreibst du das zu lösende Problem oder die Herausforderung, die das Projekt adressieren soll.]
 
-# Projektbeschreibung
-Gib eine kurze Beschreibung des Projekts und seiner Funktionalitäten.
+Anforderungen:
+[Anforderung 1]
+[Anforderung 2]
+[Anforderung 3]
+...
+2. Anwendungsfalldiagramm
+[Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
 
-# Anforderungen
-Liste die Hauptanforderungen des Projekts auf, sowohl funktional als auch nicht-funktional.
+3. Skizze der Benutzerführung
+[Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
 
-# Zeitplan
-Definiere den Zeitrahmen für das Projekt, einschließlich wichtiger Meilensteine.
+4. Testplan
+[Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
 
-# Ressourcen
-Erfasse die benötigten Ressourcen für das Projekt, wie Personal und Werkzeuge.
+5. Darstellung des geplanten Systems
+Klassendiagramm/ERM:
+[Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
 
-# Risiken
-Identifiziere mögliche Risiken und stelle einen Plan zur Risikobewältigung bereit.
+Schnittstellenbeschreibung:
+[Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
