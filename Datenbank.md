@@ -1,30 +1,32 @@
-# Mini-Pflichtenheft: [Name des Projekts/Gruppe]
+# Mini-Pflichtenheft: Entwicklung einer datenbankbasierten Verwaltungssoftware für ein Fitnessstudio
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-[Hier beschreibst du das zu lösende Problem oder die Herausforderung, die das Projekt adressieren soll.]
+Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
 
 ### Anforderungen:
-- [Anforderung 1]
-- [Anforderung 2]
-- [Anforderung 3]
-...
+- Erfassung und Verwaltung von Kundendaten
+- Abwicklung von Zahlungen und Rechnungsstellung
+- Inventarisierung und Wartung von Fitnessgeräten
+- Analyse von Trainingsdaten und Mitgliederstatistiken
+- Verwaltung von Mitarbeiterdaten und Arbeitszeiten
+- Planung und Organisation von Kursen und Workshops
 
 ## 2. Anwendungsfalldiagramm
-[Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
+Das Anwendungsfalldiagramm zeigt die Interaktionen zwischen Benutzern und dem System, einschließlich der Funktionen zur Kundenverwaltung, Abrechnung, Geräteverwaltung und Auswertung von Nutzerdaten.
 
 ## 3. Skizze der Benutzerführung
-[Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
+Eine einfache Skizze der Benutzeroberfläche wird erstellt, um die Navigation und Interaktionsmöglichkeiten für den Benutzer zu veranschaulichen.
 
 ## 4. Testplan
-[Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
+Es wird ein Testplan entwickelt, der festlegt, wie das System getestet wird, einschließlich der zu testenden Funktionen, Testmethoden und Erfolgskriterien.
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
-[Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
+Ein Klassendiagramm oder Entity-Relationship-Modell wird erstellt, um die Struktur und Beziehungen der Systemkomponenten zu zeigen.
 
 ### Schnittstellenbeschreibung:
-[Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
+Die geplanten Schnittstellen und Methoden des Systems werden beschrieben, um auf die Funktionalitäten zuzugreifen.
 
 ### Grobalgorithmus:
-[Wenn nötig, füge hier den Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm ein.]
+Bei Bedarf wird der Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm dargestellt.
