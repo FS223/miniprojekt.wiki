@@ -1,14 +1,17 @@
-# Mini-Pflichtenheft: [Name des Projekts/Gruppe]
+# Mini-Pflichtenheft: [Miniprojekt/Kundenverwaltung]
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-[Hier beschreibst du das zu lösende Problem oder die Herausforderung, die das Projekt adressieren soll.]
+Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
 
 ### Anforderungen:
-- [Anforderung 1]
-- [Anforderung 2]
-- [Anforderung 3]
-...
+- Festlegen von Stammdaten
+- Bearbeitung von Stammdaten via User-Ansicht
+- Bearbeitung von Stammdaten via Admin-Ansicht
+- Erstellen von User-Dashboard
+- Auswählen von Kursen
+- Guthaben einsehen/verwalten
+- Mitgliedschaftsverwaltung
 
 ## 2. Anwendungsfalldiagramm
 [Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
