@@ -14,7 +14,8 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Mitgliedschaftsverwaltung
 
 ## 2. Anwendungsfalldiagramm
-[Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
+![Kundenverwaltung](https://github.com/FS223/miniprojekt/assets/147699780/a550ce68-e0c2-49c0-8b79-a9c27c7aee80)
+
 
 ## 3. Skizze der Benutzerführung
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
