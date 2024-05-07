@@ -99,5 +99,6 @@ Die Benutzerfreundlichkeit ist ein zentraler Aspekt unserer Software. Wir legen 
 
 **Effizienz:**
 Unsere Software soll Ressourcen effizient nutzen und angemessene Antwortzeiten bieten, um eine reibungslose Nutzung zu gewährleisten. Wir optimieren die Leistung der Anwendung und achten auf einen geringen Ressourcenverbrauch.
+
 **Wartbarkeit:**
 Wir legen großen Wert auf die Wartbarkeit unserer Software. Der Quellcode wird klar strukturiert und dokumentiert, um eine einfache Wartung und Weiterentwicklung zu ermöglichen. Wir setzen auf bewährte Entwurfsmuster und Coding-Standards, um die Lesbarkeit und Verständlichkeit des Codes sicherzustellen.
