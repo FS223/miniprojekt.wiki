@@ -9,6 +9,9 @@
 - [Anforderung 2]
 - [Anforderung 3]
 ...
+Mussziele:
+- [Anzeige einer einfachen Listenübersicht]
+
 
 ## 2. Anwendungsfalldiagramm
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
