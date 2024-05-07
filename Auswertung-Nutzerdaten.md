@@ -16,17 +16,26 @@ Die Softwarelösung muss daher in der Lage sein, diese Herausforderungen zu bew�
 
 Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der Anforderungen, eine klare Definition der Funktionalitäten und eine sorgfältige Implementierung, um sicherzustellen, dass sie den Bedürfnissen von KraftKlub gerecht wird und gleichzeitig skalierbar und zukunftssicher ist.
 
-### Anforderungen:
-- [Anforderung 1]
-- [Anforderung 2]
-- [Anforderung 3]
-...
+### Anforderungen für die Auswertung der Nutzerdaten:
+ - Übersicht mein Kurse (s)
+ - Mein Gewicht im Verlauf (k)
+ - Meine Muskelmasse im Verlauf (k)
+ - Mein BMI im Verlauf (k)
+ - Messdaten im Verlauf (k)
+ - Farbliche Markierung in einem Kalender wann was Trainiert wurde (k)
+ - Kursbelegung (m)
+ - Membership Analyse (m)
+ - Stoßzeiten Analyse (m)
+ - Datenbankanbindung (m)
+ - UI und Design Konzept (m)
 
 ## 2. Anwendungsfalldiagramm
 [Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
 
 ## 3. Skizze der Benutzerführung
-[Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
+### 3.1 Skizze für die Studioübersicht
+![image](https://github.com/FS223/miniprojekt/assets/110029627/5e2f60e5-fe5f-4dec-a6c5-1428e4139dc0)
+### 3.2 Skizze für die Kundenübersicht
 
 ## 4. Testplan
 [Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
