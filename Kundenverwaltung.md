@@ -21,7 +21,20 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
 
 ## 4. Testplan
-[Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
+Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
+Zu diesen Testverfahren zählen:
+- GUI-Tests
+  - Anforderung: Sicherstellung der Funktionalität der GUI-Elemente unter verschiedensten Bedingungen
+  - Umsetzung: Manuelle Test, durchgeführt von ausgewählten Testpersonen.
+               Datenbank auf Funktion testen und bei gegebenen Fehlern eine passende Fehlermeldung via MessageBox ausgeben.
+  - Hilfsmittel: Postman um Datenbankabfragen zu simulieren
+
+- Unit-Tests
+  - Anforderung: Sicherstellung der Übersetzung der Daten der Datenbank in den jeweiligen C# Klassen
+  - Umsetzung: Definierung der Datenbanktabellen in C# Klassen
+               Übersetzer der Datenbank-Outputs implementieren
+               Unit-Tests für definierte Testfälle festlegen
+  - Hilfsmittel: Visual Studio 2022, MSTest
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
