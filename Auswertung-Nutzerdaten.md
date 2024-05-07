@@ -84,3 +84,17 @@ Für die Benutzeroberfläche verwenden wir das Windows Presentation Foundation (
 Als Datenbanklösung setzen wir PostgreSQL ein, eine leistungsstarke, Open-Source-Relationale Datenbank, die für ihre Zuverlässigkeit, Skalierbarkeit und Erweiterbarkeit bekannt ist. PostgreSQL bietet uns die Flexibilität, komplexe Datenstrukturen effizient zu verwalten und gleichzeitig die Integrität und Sicherheit unserer Daten zu gewährleisten.
 
 Zur Visualisierung von Daten nutzen wir die LiveCharts.WPF-Bibliothek in der Version 0.9.7, die es uns ermöglicht, dynamische und interaktive Diagramme und Grafiken in unsere Anwendung zu integrieren. Diese Bibliothek bietet eine Vielzahl von Diagrammtypen und Anpassungsoptionen, um sicherzustellen, dass wir die Daten unserer Benutzer auf anschauliche Weise präsentieren können.
+
+## 7. Qualitätsanforderungen
+Unsere Softwareentwicklung richtet sich nach den Qualitätsanforderungen gemäß ISO/IEC 25010, wobei wir uns bewusst sind, dass wir die Sicherheit und Portabilität nicht prioritär behandeln. Im Folgenden sind die Hauptqualitätsanforderungen aufgeführt, die wir in unserer Entwicklung berücksichtigen:
+
+**Funktionalität:**
+Unsere Software soll die Bedürfnisse und Anforderungen der Benutzer vollständig erfüllen. Sie muss korrekt und vollständig funktionieren und alle spezifizierten Funktionen bereitstellen.
+**Zuverlässigkeit:**
+Die Software muss zuverlässig sein und unter definierten Bedingungen konsistente Ergebnisse liefern. Wir setzen auf eine umfassende Fehlererkennung und -behandlung, um die Stabilität und Verfügbarkeit der Anwendung sicherzustellen.
+**Benutzbarkeit:**
+Die Benutzerfreundlichkeit ist ein zentraler Aspekt unserer Software. Wir legen Wert darauf, dass die Benutzeroberfläche intuitiv und leicht verständlich ist, um eine effiziente Interaktion zu ermöglichen.
+**Effizienz:**
+Unsere Software soll Ressourcen effizient nutzen und angemessene Antwortzeiten bieten, um eine reibungslose Nutzung zu gewährleisten. Wir optimieren die Leistung der Anwendung und achten auf einen geringen Ressourcenverbrauch.
+**Wartbarkeit:**
+Wir legen großen Wert auf die Wartbarkeit unserer Software. Der Quellcode wird klar strukturiert und dokumentiert, um eine einfache Wartung und Weiterentwicklung zu ermöglichen. Wir setzen auf bewährte Entwurfsmuster und Coding-Standards, um die Lesbarkeit und Verständlichkeit des Codes sicherzustellen.
