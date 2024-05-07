@@ -104,3 +104,5 @@ Wir legen großen Wert auf die Wartbarkeit unserer Software. Der Quellcode wird 
 
 ## 7. Abgrenzungen und Funktionsumfang
 Unser Projekt konzentriert sich ausschließlich auf die Auswertung und Visualisierung von Daten im Zusammenhang mit den Studios, einschließlich der Besucherzeiten, Nutzerstammdaten und Fitnessdaten. Darüber hinaus sind wir für das Design und die Umsetzung des Templates für die Nutzerverwaltung, die Visualisierung der Studiodaten und die allgemeine Anwendungsübersicht verantwortlich. Jedoch fallen einige Aufgaben außerhalb unseres Zuständigkeitsbereichs. Dazu gehören die Hardware-Implementierung für Datenmessung, die Benutzerauthentifizierung, rechtliche und Datenschutzanforderungen sowie die Dokumentation und Schulung der Benutzer. Jedoch sind wir nicht für die Backend-Entwicklung, Datenanalyse und -verarbeitung verantwortlich. Durch die klare Definition dieser Abgrenzungen können wir sicherstellen, dass unser Team sich auf die Hauptziele des Projekts konzentriert und effizient arbeitet.
+
+## 8. Abschätzung des zu bewältigenden Verarbeitungsaufwand
