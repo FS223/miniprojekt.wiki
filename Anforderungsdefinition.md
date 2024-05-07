@@ -18,16 +18,17 @@
  - User Dashboard
  - Kurswahl
 # Datenverarbeitung
- - Übersicht mein Kurse
- - Mein Gewicht im Verlauf
- - Meine Muskelmasse im Verlauf
- - Mein BMI im Verlauf
- - Messdaten im Verlauf
- - Farbliche Markierung in einem Kalender wann was Trainiert wurde
- - Kursbelegung
- - Membership Analyse
- - Stoßzeiten Analyse
- - 
+ - Übersicht mein Kurse (s)
+ - Mein Gewicht im Verlauf (k)
+ - Meine Muskelmasse im Verlauf (k)
+ - Mein BMI im Verlauf (k)
+ - Messdaten im Verlauf (k)
+ - Farbliche Markierung in einem Kalender wann was Trainiert wurde (k)
+ - Kursbelegung (m)
+ - Membership Analyse (m)
+ - Stoßzeiten Analyse (m)
+ - Datenbankanbindung (m)
+ - UI und Design Konzept (m)
 
 <head>
 
