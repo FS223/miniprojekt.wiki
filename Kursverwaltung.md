@@ -11,7 +11,7 @@
 ...
 
 ## 2. Anwendungsfalldiagramm
-[Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
+![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
 
 ## 3. Skizze der Benutzerführung
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
