@@ -39,7 +39,32 @@ Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der An
 ![image](https://github.com/FS223/miniprojekt/assets/110029627/8b14f875-9117-482e-bc11-3065f0b32ac0)
 
 ## 4. Testplan
-[Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
+**Testen der Kursbelegung**
+1. Die Kurse sind Graphisch in einer Timeline dargestellt
+2. Durch Klicken auf einen Kurs erscheint ein Pop-up das mit 2 Buttons ausgestattet ist, "Kurs belegen" und "Abbrechen".
+3. Beide Buttons müssen getestet werden und erfüllen ihre beschriebene Funktion
+4. Wurde der Kursbelegt soll dies Farblich angezeigt werden
+5. Volle Kurse sollen ebenfalls Farblich gekennzeichnet sein und sind nicht mehr buchbar
+
+**Testen der Membership Analyse**
+1. Die gesamt Menge aller Memberships wird graphisch dargestellt und verglichen
+2. Der Graph ist nur einsehbar als Admin/Angestellter
+3. Durch bearbeiten der Datenbank soll getestet werden ob der Graph sich richtig aktualisiert
+
+**Testen der Stoßzeit Analyse** 
+1. Es wird ein Balkendiagramm des heutigen und Vortages dargestellt
+2. Das heutige überschreibt das gestrige
+3. Der aktuelle Zeitpunkt wird durch eine gestrichelte Linie dargestellt
+4. Das Diagramm aktualisiert sich automatisch jede Stunde
+5. Es ist weder durch Kunden noch Angestellte bearbeitbar
+
+**Testen der Datenbankanbindung**
+1. Studioübersicht laden
+2. Werte in der Datenbank ändern
+3. Neu laden und verifizieren das neue Datenübernommen wurden
+4. Wiederhole Schritt 2. und 3. für die Kundenansicht
+
+
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
