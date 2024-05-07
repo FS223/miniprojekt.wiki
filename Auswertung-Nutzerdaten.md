@@ -90,10 +90,13 @@ Unsere Softwareentwicklung richtet sich nach den Qualitätsanforderungen gemäß
 
 **Funktionalität:**
 Unsere Software soll die Bedürfnisse und Anforderungen der Benutzer vollständig erfüllen. Sie muss korrekt und vollständig funktionieren und alle spezifizierten Funktionen bereitstellen.
+
 **Zuverlässigkeit:**
 Die Software muss zuverlässig sein und unter definierten Bedingungen konsistente Ergebnisse liefern. Wir setzen auf eine umfassende Fehlererkennung und -behandlung, um die Stabilität und Verfügbarkeit der Anwendung sicherzustellen.
+
 **Benutzbarkeit:**
 Die Benutzerfreundlichkeit ist ein zentraler Aspekt unserer Software. Wir legen Wert darauf, dass die Benutzeroberfläche intuitiv und leicht verständlich ist, um eine effiziente Interaktion zu ermöglichen.
+
 **Effizienz:**
 Unsere Software soll Ressourcen effizient nutzen und angemessene Antwortzeiten bieten, um eine reibungslose Nutzung zu gewährleisten. Wir optimieren die Leistung der Anwendung und achten auf einen geringen Ressourcenverbrauch.
 **Wartbarkeit:**
