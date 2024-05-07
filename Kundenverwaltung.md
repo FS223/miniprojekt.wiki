@@ -5,10 +5,14 @@
 Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
 
 ### Anforderungen:
+## Muss Ziele:
 - Festlegen von Stammdaten
 - Bearbeitung von Stammdaten via User-Ansicht
 - Bearbeitung von Stammdaten via Admin-Ansicht
+## Soll Ziele
 - Erstellen von User-Dashboard
+
+## Kann Ziele
 - Auswählen von Kursen
 - Guthaben einsehen/verwalten
 - Mitgliedschaftsverwaltung
