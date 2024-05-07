@@ -2,15 +2,25 @@
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-[Hier beschreibst du das zu lösende Problem oder die Herausforderung, die das Projekt adressieren soll.]
+    Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt.
 
 ### Anforderungen:
-- [Anforderung 1]
-- [Anforderung 2]
-- [Anforderung 3]
-...
-Mussziele:
-- [Anzeige einer einfachen Listenübersicht]
+    Mussziele:
+    - [Anzeige einer einfachen Listenübersicht aller Kurse (Bezeichner, Teilnehmer/MaxTeilnehmer)]
+    - [Öffnen der Detailansicht per Klick auf den Kurs]
+    - [Bearbeiten der Kursdetails auf der Detailansicht über Bearbeiten-Button]
+    - [Speichern der geänderten Kursdetails per Speicher-Button]
+    
+    Sollziele:
+    - [Datenvalidierung]
+    - [Hinzufügen von Kursen über Button auf der Listenübersicht]
+        - [Öffnet leere Detailansicht zum Erstellen des neuen Kurses]
+    - [Löschen von Kursen über Button auf der Listenübersicht]
+    
+    Kannziele:
+    - [Kursleiter im Kurs verwalten]
+    - [Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern]
+    - [Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht]
 
 
 ## 2. Anwendungsfalldiagramm
