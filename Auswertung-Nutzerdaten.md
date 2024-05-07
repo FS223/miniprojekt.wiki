@@ -75,3 +75,12 @@ Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der An
 
 ### Grobalgorithmus:
 [Wenn nötig, füge hier den Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm ein.]
+
+## 6. Organisatorisches und Technisches Umfeld
+Unsere Software wird in C# entwickelt, einer leistungsstarken und vielseitigen Programmiersprache, die es uns ermöglicht, robuste und skalierbare Anwendungen zu erstellen. Wir setzen dabei auf das .NET 7-Framework, das uns eine umfassende Funktionalität bietet und die Entwicklung effizienter und wartbarer Code ermöglicht.
+
+Für die Benutzeroberfläche verwenden wir das Windows Presentation Foundation (WPF), eine moderne Technologie, die es uns ermöglicht, ansprechende und benutzerfreundliche Oberflächen zu gestalten. Durch die Verwendung von WPF können wir eine Vielzahl von Funktionen implementieren, um die Benutzererfahrung zu verbessern und gleichzeitig eine hohe Leistung zu gewährleisten.
+
+Als Datenbanklösung setzen wir PostgreSQL ein, eine leistungsstarke, Open-Source-Relationale Datenbank, die für ihre Zuverlässigkeit, Skalierbarkeit und Erweiterbarkeit bekannt ist. PostgreSQL bietet uns die Flexibilität, komplexe Datenstrukturen effizient zu verwalten und gleichzeitig die Integrität und Sicherheit unserer Daten zu gewährleisten.
+
+Zur Visualisierung von Daten nutzen wir die LiveCharts.WPF-Bibliothek in der Version 0.9.7, die es uns ermöglicht, dynamische und interaktive Diagramme und Grafiken in unsere Anwendung zu integrieren. Diese Bibliothek bietet eine Vielzahl von Diagrammtypen und Anpassungsoptionen, um sicherzustellen, dass wir die Daten unserer Benutzer auf anschauliche Weise präsentieren können.
