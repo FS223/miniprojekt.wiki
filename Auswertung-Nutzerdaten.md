@@ -102,10 +102,10 @@ Unsere Software soll Ressourcen effizient nutzen und angemessene Antwortzeiten b
 **Wartbarkeit:**
 Wir legen großen Wert auf die Wartbarkeit unserer Software. Der Quellcode wird klar strukturiert und dokumentiert, um eine einfache Wartung und Weiterentwicklung zu ermöglichen. Wir setzen auf bewährte Entwurfsmuster und Coding-Standards, um die Lesbarkeit und Verständlichkeit des Codes sicherzustellen.
 
-## 7. Abgrenzungen und Funktionsumfang
+## 8. Abgrenzungen und Funktionsumfang
 Unser Projekt konzentriert sich ausschließlich auf die Auswertung und Visualisierung von Daten im Zusammenhang mit den Studios, einschließlich der Besucherzeiten, Nutzerstammdaten und Fitnessdaten. Darüber hinaus sind wir für das Design und die Umsetzung des Templates für die Nutzerverwaltung, die Visualisierung der Studiodaten und die allgemeine Anwendungsübersicht verantwortlich. Jedoch fallen einige Aufgaben außerhalb unseres Zuständigkeitsbereichs. Dazu gehören die Hardware-Implementierung für Datenmessung, die Benutzerauthentifizierung, rechtliche und Datenschutzanforderungen sowie die Dokumentation und Schulung der Benutzer. Jedoch sind wir nicht für die Backend-Entwicklung, Datenanalyse und -verarbeitung verantwortlich. Durch die klare Definition dieser Abgrenzungen können wir sicherstellen, dass unser Team sich auf die Hauptziele des Projekts konzentriert und effizient arbeitet.
 
-## 8. Abschätzung des zu bewältigenden Verarbeitungsaufwand
+## 9. Abschätzung des zu bewältigenden Verarbeitungsaufwand
 
-## 9. Anforderung an zukünftige Endnutzer
+## 10. Anforderung an zukünftige Endnutzer
 Unsere Software wird durch ein intuitives Design und klare Benennung der Funktionen gekennzeichnet sein, was die Bedienung besonders einfach macht. Die Anwendung erfordert keine umfangreichen Schulungen und bietet eine schnelle Einarbeitungszeit. Dank einer benutzerfreundlichen Oberfläche können Nutzer mühelos durch die Funktionen navigieren.
