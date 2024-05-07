@@ -1,4 +1,4 @@
-# Mini-Pflichtenheft: [Name des Projekts/Gruppe]
+# Mini-Pflichtenheft: Kursverwaltung
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
@@ -6,21 +6,21 @@
 
 ### Anforderungen:
     Mussziele:
-    - [Anzeige einer einfachen Listenübersicht aller Kurse (Bezeichner, Teilnehmer/MaxTeilnehmer)]
-    - [Öffnen der Detailansicht per Klick auf den Kurs]
-    - [Bearbeiten der Kursdetails auf der Detailansicht über Bearbeiten-Button]
-    - [Speichern der geänderten Kursdetails per Speicher-Button]
+    - Anzeige einer einfachen Listenübersicht aller Kurse (Bezeichner, Teilnehmer/MaxTeilnehmer)
+    - Öffnen der Detailansicht per Klick auf den Kurs
+    - Bearbeiten der Kursdetails auf der Detailansicht über Bearbeiten-Button
+    - Speichern der geänderten Kursdetails per Speicher-Button
     
     Sollziele:
-    - [Datenvalidierung]
-    - [Hinzufügen von Kursen über Button auf der Listenübersicht]
-        - [Öffnet leere Detailansicht zum Erstellen des neuen Kurses]
-    - [Löschen von Kursen über Button auf der Listenübersicht]
+    - Datenvalidierung
+    - Hinzufügen von Kursen über Button auf der Listenübersicht
+        - Öffnet leere Detailansicht zum Erstellen des neuen Kurses
+    - Löschen von Kursen über Button auf der Listenübersicht
     
     Kannziele:
-    - [Kursleiter im Kurs verwalten]
-    - [Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern]
-    - [Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht]
+    - Kursleiter im Kurs verwalten
+    - Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern
+    - Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht
 
 
 ## 2. Anwendungsfalldiagramm
