@@ -14,10 +14,10 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Mitgliedschaftsverwaltung
 
 ## 2. Anwendungsfalldiagramm
-#2.1 Anwendungsfalldiagramm - User-Sicht
+### 2.1 Anwendungsfalldiagramm - User-Sicht
 ![Kundenverwaltung_1](https://github.com/FS223/miniprojekt/assets/147699780/c5385683-8dae-4f11-a7ae-f7e648e2c2d1)
 
-#2.2 Anwendungsfalldiagramm - Admin-Sicht
+### 2.2 Anwendungsfalldiagramm - Admin-Sicht
 ![Kundenverwaltung_2](https://github.com/FS223/miniprojekt/assets/147699780/aed1707e-59b2-4431-a568-c7f3532e9b5d)
 
 
