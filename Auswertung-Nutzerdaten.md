@@ -36,6 +36,7 @@ Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der An
 ### 3.1 Skizze für die Studioübersicht
 ![image](https://github.com/FS223/miniprojekt/assets/110029627/5e2f60e5-fe5f-4dec-a6c5-1428e4139dc0)
 ### 3.2 Skizze für die Kundenübersicht
+![image](https://github.com/FS223/miniprojekt/assets/110029627/8b14f875-9117-482e-bc11-3065f0b32ac0)
 
 ## 4. Testplan
 [Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
