@@ -2,7 +2,7 @@
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt.
+Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt. Aktuell erfolgt die Kursverwaltung schriftlich auf Papier, was in vielerlei Hinsicht ineffizient und unsicher ist, da viel Papiermüll entsteht und die Dokumente sehr leicht verloren gehen können.
 
 ### Anforderungen:
 **Mussziele**:
@@ -43,6 +43,8 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 ![Klassendigramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/09c75e90-c31b-44b4-8be2-d2099dc49f52)
+
+## Abgrenzung
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
