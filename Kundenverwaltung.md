@@ -2,7 +2,7 @@
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-Das Fitnessstudio „Kraftklub“, welches Deutschland weit in 4 verschiedenen Standorten vertreten ist, benötigt eine Verwaltungssoftware zur generellen Verwaltung der verschiedenen Prozessabläufe. Die Entwicklung diese Software wird vom Auftragnehmer „FS223 GmbH & Co“ übernommen.
+Das Fitnessstudio „Kraftklub“, welches Deutschland weit in 4 verschiedenen Standorten vertreten ist, benötigt eine Verwaltungssoftware zur generellen Verwaltung ihrer verschiedenen Prozessabläufe. Die Entwicklung diese Software wird vom Auftragnehmer „FS223 GmbH & Co“ übernommen.
 Zum derzeitigen Zeitpunkt verwalten die verschiedenen Standorte dezentralisiert die Verwaltung der benannten Prozessabläufe selbstständig.
 Das Ziel des Projektes ist es eine effiziente Verwaltungssoftware zu erstellen, aufgrund von welcher betrieblichen Abläufen langfristig optimiert und Ressourcen effektiver verwaltet werden können.
 Die Teilanwendung, welche von unserer Untergruppe entwickelt wird behandelt den Themenbereich der Kundenverwaltung.
@@ -17,6 +17,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Bearbeitung von Stammdaten via Admin-Ansicht
 ### 2.2 Soll Ziele:
 - Erstellen von User-Dashboard
+- Erstellen von graphischer Oberfläche
 
 ### 2.3 Kann Ziele:
 - Auswählen von Kursen
