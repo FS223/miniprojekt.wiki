@@ -30,7 +30,7 @@ Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der An
  - UI und Design Konzept (m)
 
 ## 2. Anwendungsfalldiagramm
-[Hier fügst du das Anwendungsfalldiagramm ein und gibst eine kurze Beschreibung der wichtigsten Funktionen und Interaktionen.]
+![image](https://github.com/FS223/miniprojekt/assets/110029627/d236ef10-48a2-4598-af01-da581cc685eb)
 
 ## 3. Skizze der Benutzerführung
 ### 3.1 Skizze für die Studioübersicht
