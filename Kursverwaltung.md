@@ -44,7 +44,8 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 ### Klassendiagramm/ERM:
 ![Klassendigramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/09c75e90-c31b-44b4-8be2-d2099dc49f52)
 
-## Abgrenzung
+## 6. Abgrenzung und Funktionsumfang
+Unser Projekt umfasst ausschließlich die Implementierung einer Kursverwaltung. Dazu gehört ein Fenster, dass eine grobe Listenübersicht anzeigt
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
