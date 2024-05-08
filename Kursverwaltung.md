@@ -42,7 +42,8 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
-![Klassendiagramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/a611eccb-e8fa-460c-9128-3ca4c0a9ba66)
+![Klassendiagramm Kursverwaltung Kurs](https://github.com/FS223/miniprojekt/assets/155109510/a7dea836-6c58-440e-9e4b-9e2e610ac95d)
+
 
 ## 6. Abgrenzung und Funktionsumfang
 Unser Projekt umfasst ausschließlich die Kursverwaltung. Dazu gehört die Erstellung und Implementierung eines Templates zur groben Listenübersicht aller Kurse, sowie ein Template zur Darstellung einer Detailansicht eines spezifischen Kurses. Die Kursklasse die wir erstellen, besteht aus Kursinformationen, Termindaten und eingetragenen Kunden. Der Kunde soll in der Lage sein neue Kurse erstellen oder bestehende Kurse bearbeiten zu können. Die bestehenden Kurse entnehmen wir der Datenbank und neue Kurse werden dort eingepflegt.
