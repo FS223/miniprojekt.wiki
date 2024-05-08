@@ -107,5 +107,7 @@ Unser Projekt konzentriert sich ausschließlich auf die Auswertung und Visualisi
 
 ## 9. Abschätzung des zu bewältigenden Verarbeitungsaufwand
 
+![image](https://github.com/FS223/miniprojekt/assets/110029627/c652a900-d98a-457e-a109-2debdfeeee5c)
+
 ## 10. Anforderung an zukünftige Endnutzer
 Unsere Software wird durch ein intuitives Design und klare Benennung der Funktionen gekennzeichnet sein, was die Bedienung besonders einfach macht. Die Anwendung erfordert keine umfangreichen Schulungen und bietet eine schnelle Einarbeitungszeit. Dank einer benutzerfreundlichen Oberfläche können Nutzer mühelos durch die Funktionen navigieren.
