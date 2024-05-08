@@ -42,7 +42,7 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
-![Klassendiagramm Kursverwaltung Kurs](https://github.com/FS223/miniprojekt/assets/155109510/a7dea836-6c58-440e-9e4b-9e2e610ac95d)
+![Klassendiagramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/98daa52f-a7ce-4c82-a3cb-a2eb23bf1dec)
 
 
 ## 6. Abgrenzung und Funktionsumfang
