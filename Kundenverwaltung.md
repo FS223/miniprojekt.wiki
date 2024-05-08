@@ -2,33 +2,44 @@
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
+Das Fitnessstudio „Kraftklub“, welches Deutschland weit in 4 verschiedenen Standorten vertreten ist, benötigt eine Verwaltungssoftware zur generellen Verwaltung der verschiedenen Prozessabläufe. Die Entwicklung diese Software wird vom Auftragnehmer „FS223 GmbH & Co“ übernommen.
+Zum derzeitigen Zeitpunkt verwalten die verschiedenen Standorte dezentralisiert die Verwaltung der benannten Prozessabläufe selbstständig.
+Das Ziel des Projektes ist es eine effiziente Verwaltungssoftware zu erstellen, aufgrund von welcher betrieblichen Abläufen langfristig optimiert und Ressourcen effektiver verwaltet werden können.
+Die Teilanwendung, welche von unserer Untergruppe entwickelt wird behandelt den Themenbereich der Kundenverwaltung.
+Dieser Themenbereich beinhaltet die Erfassung der Stammdaten von Kunden und die Verwaltung von Stammdaten aus Sicht des Users, sowie der Admins.
+Nicht unter diesen Themenbereich fallend ist die Erstellung einer Login-/Registrierungs-Maske, sowie die ursprüngliche Aufnahme von Login-Daten.
 
-### Anforderungen:
-## Muss Ziele:
+## 2. Anforderungen:
+Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
+### 2.1 Muss Ziele:
 - Festlegen von Stammdaten
 - Bearbeitung von Stammdaten via User-Ansicht
 - Bearbeitung von Stammdaten via Admin-Ansicht
-## Soll Ziele
+### 2.2 Soll Ziele:
 - Erstellen von User-Dashboard
 
-## Kann Ziele
+### 2.3 Kann Ziele:
 - Auswählen von Kursen
 - Guthaben einsehen/verwalten
 - Mitgliedschaftsverwaltung
 
-## 2. Anwendungsfalldiagramm
-### 2.1 Anwendungsfalldiagramm - User-Sicht
+### 2.4 Abgrenzungskriterien:
+- Login-/ Registrierungs-Maske für den User erstellen
+- Erstellen von Kursen
+
+
+## 3. Anwendungsfalldiagramm
+### 3.1 Anwendungsfalldiagramm - User-Sicht
 ![Kundenverwaltung_1](https://github.com/FS223/miniprojekt/assets/147699780/c5385683-8dae-4f11-a7ae-f7e648e2c2d1)
 
-### 2.2 Anwendungsfalldiagramm - Admin-Sicht
+### 3.2 Anwendungsfalldiagramm - Admin-Sicht
 ![Kundenverwaltung_2](https://github.com/FS223/miniprojekt/assets/147699780/aed1707e-59b2-4431-a568-c7f3532e9b5d)
 
 
-## 3. Skizze der Benutzerführung
+## 4. Skizze der Benutzerführung
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
 
-## 4. Testplan
+## 5. Testplan
 Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
 Zu diesen Testverfahren zählen:
 - GUI-Tests
@@ -44,10 +55,9 @@ Zu diesen Testverfahren zählen:
                Unit-Tests für definierte Testfälle festlegen
   - Hilfsmittel: Visual Studio 2022, MSTest
 
-## 5. Darstellung des geplanten Systems
+## 6. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 [Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
-![Klassendiagramm](https://github.com/FS223/miniprojekt/assets/108408420/cd284f4f-70ea-4fc6-a55c-9b0ece821a40)
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
