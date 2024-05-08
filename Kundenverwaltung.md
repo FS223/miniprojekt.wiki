@@ -58,6 +58,7 @@ Zu diesen Testverfahren zählen:
 ## 6. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 [Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
+![minip drawio](https://github.com/FS223/miniprojekt/assets/108408420/c09af419-3f74-4659-bf72-8b2ddcd25d8f)
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
