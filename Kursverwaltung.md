@@ -27,7 +27,7 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
 
 ## 3. Skizze der Benutzerführung
-[Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
+![image](https://github.com/FS223/miniprojekt/assets/155109510/315553c8-079a-4bdb-887b-7b44460e632d)
 
 ## 4. Testplan
 | Wie                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
