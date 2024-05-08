@@ -36,7 +36,7 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 |-----------------------------------------------------------------|----------------------|----------------|----------------------------------------------------------------------------|
 | Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                              |
 | Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                     |
-| In Detailbearbeitung wechseln, Details ändern und speichern     | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt |
+| In der Detailbearbeitung Details ändern und speichern     | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt |
 | Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                             |
 | Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                      |
 
