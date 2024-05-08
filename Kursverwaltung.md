@@ -59,7 +59,8 @@ Unser Projekt umfasst ausschließlich die Implementierung einer Kursverwaltung. 
 - GitHub
  
 **Beschreibung:**
-Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatoirschen Informationen gespeichert werden. Die Entwicklung der C# WPF Anwendung wird in Microsoft Visual Studio durchgeführt. 
+
+Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
