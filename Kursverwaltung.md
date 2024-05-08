@@ -54,6 +54,7 @@ Unser Projekt umfasst ausschließlich die Implementierung einer Kursverwaltung. 
 - Visual Studio
 - C#
 - WPF
+
 **Organisation:**
 - GitHub
  
