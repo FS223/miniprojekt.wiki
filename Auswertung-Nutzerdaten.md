@@ -16,6 +16,13 @@ Die Softwarelösung muss daher in der Lage sein, diese Herausforderungen zu bew�
 
 Die Entwicklung einer solchen Software erfordert eine gründliche Analyse der Anforderungen, eine klare Definition der Funktionalitäten und eine sorgfältige Implementierung, um sicherzustellen, dass sie den Bedürfnissen von KraftKlub gerecht wird und gleichzeitig skalierbar und zukunftssicher ist.
 
+### Anforderungen der Kunden an uns
+Als Fitnessstudio KraftKlub sind wir auf der Suche nach einer maßgeschneiderten Softwarelösung, die es unseren Kunden ermöglicht, ihre Fitnessziele effektiv zu verfolgen und ihre Trainingsergebnisse zu optimieren. Wir benötigen eine Plattform, die es den Mitgliedern leicht macht, ihre persönlichen Daten wie Gewicht, Muskelmasse und BMI einzugeben und ihren Fortschritt über die Zeit zu verfolgen. Die Software sollte zudem eine übersichtliche Darstellung der Kursangebote und -zeiten bieten, damit die Mitglieder ihre Trainingsplanung optimal gestalten können.
+
+Wir erwarten von der Software auch eine Analysefunktion, die es uns ermöglicht, die Auslastung unserer Studios zu überwachen und Stoßzeiten zu identifizieren. Darüber hinaus benötigen wir eine detaillierte Mitgliedschaftsanalyse, um Einblicke in das Nutzerverhalten zu gewinnen und unsere Dienstleistungen entsprechend anzupassen.
+
+Im Hinblick auf das Design der Benutzeroberfläche erwarten wir eine ansprechende und benutzerfreundliche Gestaltung, die es unseren Mitgliedern leicht macht, sich in der Software zu orientieren und die gewünschten Funktionen schnell zu finden.
+
 ### Anforderungen für die Auswertung der Nutzerdaten:
  - Übersicht mein Kurse (s)
  - Mein Gewicht im Verlauf (k)
