@@ -30,15 +30,15 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
 
 ## 4. Testplan
-[Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
-
-| Wie                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                         |
-|-----------------------------------------------------------------|----------------------|----------------|----------------------------------------------------------------------------|
-| Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                              |
-| Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                     |
-| In der Detailbearbeitung Details ändern und speichern     | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt |
-| Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                             |
-| Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                      |
+| Wie                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
+|-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
+| Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
+| Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                                            |
+| In der Detailbearbeitung Details ändern und speichern           | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt                        |
+| Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                                                    |
+| Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                                             |
+| Eingabe von korrekten Daten                                     | Eingabevalidierung   | Black-Box-Test | Objekte werden mit korrekten Daten erstellt                                                       |
+| Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
