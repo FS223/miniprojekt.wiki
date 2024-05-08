@@ -114,7 +114,7 @@ Unser Projekt konzentriert sich ausschließlich auf die Auswertung und Visualisi
 
 ## 9. Abschätzung des zu bewältigenden Verarbeitungsaufwand
 
-![Simple Software Development Plan](https://github.com/FS223/miniprojekt/assets/110029627/b99992d8-ca90-42ac-8b67-0957558d1db4)
+![Simple Software Development Plan (1)](https://github.com/FS223/miniprojekt/assets/110029627/f8acae88-342f-4e58-9c20-a958aa636012)
 
 ## 10. Anforderung an zukünftige Endnutzer
 Unsere Software wird durch ein intuitives Design und klare Benennung der Funktionen gekennzeichnet sein, was die Bedienung besonders einfach macht. Die Anwendung erfordert keine umfangreichen Schulungen und bietet eine schnelle Einarbeitungszeit. Dank einer benutzerfreundlichen Oberfläche können Nutzer mühelos durch die Funktionen navigieren.
