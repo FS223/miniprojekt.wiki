@@ -2,11 +2,11 @@
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
-    Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt.
+Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt.
 
 ### Anforderungen:
     Mussziele:
-    - Anzeige einer einfachen Listenübersicht aller Kurse (Bezeichner, Teilnehmer/MaxTeilnehmer)
+    - Anzeige einer einfachen Listenübersicht aller Kurse
     - Öffnen der Detailansicht per Klick auf den Kurs
     - Bearbeiten der Kursdetails auf der Detailansicht über Bearbeiten-Button
     - Speichern der geänderten Kursdetails per Speicher-Button
