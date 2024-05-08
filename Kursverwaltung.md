@@ -31,8 +31,6 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 
 ## 4. Testplan
 [Hier legst du fest, wie das geplante System getestet werden soll, einschließlich der zu testenden Funktionen, Testmethoden und Kriterien für den Erfolg.]
-* Blackbox-Tests
-
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
