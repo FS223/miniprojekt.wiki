@@ -47,6 +47,7 @@ Zu diesen Testverfahren zählen:
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 [Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
+![Klassendiagramm](https://github.com/FS223/miniprojekt/assets/108408420/cd284f4f-70ea-4fc6-a55c-9b0ece821a40)
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
