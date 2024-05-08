@@ -36,7 +36,7 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
-[Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
+![Klassendigramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/09c75e90-c31b-44b4-8be2-d2099dc49f52)
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
