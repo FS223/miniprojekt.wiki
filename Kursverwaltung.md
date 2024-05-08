@@ -47,6 +47,19 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 ## 6. Abgrenzung und Funktionsumfang
 Unser Projekt umfasst ausschließlich die Implementierung einer Kursverwaltung. Dazu gehört ein Fenster, dass eine Listenübersicht aller existierenden Kurse mit einigen wichtigen Attributen anzeigt. Dazu gibt es eine Detailansicht, die per Klick auf den Listeneintrag geöffnet wird, welche alle Daten zu einem Kurs darstellt.
 
+## 7. Organisatorisches und Technisches Umfeld
+ 
+### Verwendete Mittel
+**Entwicklung:**
+- Visual Studio
+- C#
+- WPF
+**Organisation:**
+- GitHub
+ 
+**Beschreibung:**
+Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatoirschen Informationen gespeichert werden. Die Entwicklung der C# WPF Anwendung wird in Microsoft Visual Studio durchgeführt. 
+
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
 
