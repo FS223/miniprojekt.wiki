@@ -44,7 +44,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 -Datensynchronisierung: Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
 
-```markdown
+
 ## 3. Produkteinsatz:
 
 Die Zielsoftware, eine WPF-Anwendung, ist für den Einsatz im Fitnessstudio "Kraftklub" gedacht. Sie soll dazu dienen, verschiedene betriebliche Abläufe zu verwalten und ist sowohl für das Personal des Fitnessstudios als auch für die Mitglieder des Gyms konzipiert.
@@ -74,7 +74,7 @@ Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine admin
 ### Datensynchronisierung:
 
 Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
-```
+
 
 
 
