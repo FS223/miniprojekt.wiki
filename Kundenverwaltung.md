@@ -67,11 +67,11 @@ Die Zielsoftware, eine WPF-Anwendung, ist für den Einsatz im Fitnessstudio "Kra
 - Sie läuft auf Desktop-Computern oder Laptops, die vom Personal des Fitnessstudios verwendet werden.
 - Mitglieder können die Anwendung über eigene Terminals im Fitnessstudio nutzen.
 
-#### Prozess zur Genehmigung von Konto-Löschung:
+##### Prozess zur Genehmigung von Konto-Löschung:
 
 Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine administrative Genehmigung erforderlich. Wenn ein Fitnessstudio-Mitglied einen Antrag auf Kontolöschung stellt, fordert das System das Administratorpersonal auf, eine Genehmigung zu erteilen. Nach der Genehmigung wird das Konto des Mitglieds zusammen mit den zugehörigen Daten dauerhaft aus dem System gelöscht.
 
-#### Datensynchronisierung:
+##### Datensynchronisierung:
 
 Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
