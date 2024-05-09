@@ -43,6 +43,45 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Prozess zur Genehmigung von Konto-Löschung: Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine administrative Genehmigung erforderlich. Wenn ein Fitnessstudio-Mitglied einen Antrag auf Kontolöschung stellt, fordert das System das admin auf, eine Genehmigung zu erteilen. Nach der Genehmigung wird das Konto des Mitglieds zusammen mit den zugehörigen Daten dauerhaft aus dem System gelöscht.
 -Datensynchronisierung: Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
+
+```markdown
+## 3. Produkteinsatz:
+
+Die Zielsoftware, eine WPF-Anwendung, ist für den Einsatz im Fitnessstudio "Kraftklub" gedacht. Sie soll dazu dienen, verschiedene betriebliche Abläufe zu verwalten und ist sowohl für das Personal des Fitnessstudios als auch für die Mitglieder des Gyms konzipiert.
+
+### Anwendungsbereiche:
+
+- Verwaltung der Kundenstammdaten: Erfassung und Bearbeitung von Kundendaten aus der Perspektive des Personals und der Administratoren.
+- Dashboard für Benutzer: Bereitstellung eines benutzerfreundlichen Dashboards für die Mitglieder des Fitnessstudios. Hier können sie relevante Informationen wie ihren Mitgliedschaftsstatus oder gebuchte Kurse einsehen.
+- Homepage: Integration einer Homepage, die den Mitgliedern Informationen über das Fitnessstudio, Kursangebote, Öffnungszeiten usw. bietet.
+- Graphische Benutzeroberfläche: Bereitstellung einer intuitiven Oberfläche für das Personal und die Mitglieder, um einfach mit der Anwendung zu interagieren und relevante Informationen abzurufen.
+
+### Zielgruppen:
+
+- Personal des Fitnessstudios: Administratoren und Mitarbeiter, die für die Verwaltung der Kundendaten und betrieblichen Abläufe verantwortlich sind.
+- Mitglieder des Fitnessstudios: Personen, die Mitglieder im Fitnessstudio sind und die Anwendung nutzen, um sich für Kurse anzumelden, ihren Kontostand einzusehen oder ihre persönlichen Daten zu aktualisieren.
+
+### Betriebsbedingungen:
+
+- Die Anwendung wird an verschiedenen Standorten des Fitnessstudios "Kraftklub" in Deutschland eingesetzt.
+- Sie läuft auf Desktop-Computern oder Laptops, die vom Personal des Fitnessstudios verwendet werden.
+- Mitglieder können die Anwendung über eigene Terminals im Fitnessstudio nutzen.
+
+### Prozess zur Genehmigung von Konto-Löschung:
+
+Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine administrative Genehmigung erforderlich. Wenn ein Fitnessstudio-Mitglied einen Antrag auf Kontolöschung stellt, fordert das System das Administratorpersonal auf, eine Genehmigung zu erteilen. Nach der Genehmigung wird das Konto des Mitglieds zusammen mit den zugehörigen Daten dauerhaft aus dem System gelöscht.
+
+### Datensynchronisierung:
+
+Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
+```
+
+
+
+
+
+
+
 ## 4. Anwendungsfalldiagramm
 ### 4.1 Anwendungsfalldiagramm - User-Sicht
 ![Kundenverwaltung_1](https://github.com/FS223/miniprojekt/assets/147699780/c5385683-8dae-4f11-a7ae-f7e648e2c2d1)
