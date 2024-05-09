@@ -120,7 +120,7 @@ Zu diesen Testverfahren zählen:
 
 
 
-```html
+
 <table>
   <tr>
     <th>Qualitätsziel</th>
@@ -147,5 +147,4 @@ Zu diesen Testverfahren zählen:
     <td>Durchführung von Systemtests zur Überprüfung der Stabilität und Fehlerfreiheit, Analyse von Fehlerprotokollen und Ausnahmelogs</td>
   </tr>
 </table>
-```
 
