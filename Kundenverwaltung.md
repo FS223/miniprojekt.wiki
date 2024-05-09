@@ -47,8 +47,6 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 
 ## 3. Produkteinsatz:
 
-Die Zielsoftware, eine WPF-Anwendung, ist für den Einsatz im Fitnessstudio "Kraftklub" gedacht. Sie soll dazu dienen, verschiedene betriebliche Abläufe zu verwalten und ist sowohl für das Personal des Fitnessstudios als auch für die Mitglieder des Gyms konzipiert.
-
 ### Anwendungsbereiche:
 
 - Verwaltung der Kundenstammdaten: Erfassung und Bearbeitung von Kundendaten aus der Perspektive des Personals und der Administratoren.
