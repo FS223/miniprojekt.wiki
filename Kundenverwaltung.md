@@ -117,3 +117,35 @@ Zu diesen Testverfahren zählen:
 
 ### Grobalgorithmus:
 [Wenn nötig, füge hier den Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm ein.]
+
+
+
+```html
+<table>
+  <tr>
+    <th>Qualitätsziel</th>
+    <th>Qualitätskriterien</th>
+    <th>Qualitätserreichung</th>
+    <th>Qualitätskontrolle</th>
+  </tr>
+  <tr>
+    <td>Geringe Ladezeit</td>
+    <td>Maximal drei Sekunden bei handelsüblichem Anschluss</td>
+    <td>Begrenzte Anzahl sowie Kompression von Bildern und Grafiken</td>
+    <td>Aufrufen jeder Unterseite mit Stoppuhr</td>
+  </tr>
+  <tr>
+    <td>Übersichtlichkeit</td>
+    <td>Jede Unterseite wird innerhalb von max. zehn Sekunden gefunden</td>
+    <td>Flache Struktur (maximal drei Klicks bis zum gesuchten Produkt usw.)</td>
+    <td>Tests mit nicht Fachkundigen Personen</td>
+  </tr>
+  <tr>
+    <td>Zuverlässigkeit</td>
+    <td>Minimierung von Abstürzen und Fehlern</td>
+    <td>Implementierung von Fehlerbehandlungsmechanismen und Protokollierung von Ausnahmen</td>
+    <td>Durchführung von Systemtests zur Überprüfung der Stabilität und Fehlerfreiheit, Analyse von Fehlerprotokollen und Ausnahmelogs</td>
+  </tr>
+</table>
+```
+
