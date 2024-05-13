@@ -25,8 +25,16 @@ Es wird ein Testplan entwickelt, der festlegt, wie das System getestet wird, ein
 ### Klassendiagramm/ERM:
 Ein Klassendiagramm oder Entity-Relationship-Modell wird erstellt, um die Struktur und Beziehungen der Systemkomponenten zu zeigen.
 
-### Schnittstellenbeschreibung:
-Die geplanten Schnittstellen und Methoden des Systems werden beschrieben, um auf die Funktionalitäten zuzugreifen.
+### Organisatorisches und Technisches Umfeld
+Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt.
 
+###Entwicklung:
+Visual Studio
+-C#
+-WPF
+##Organisation:
+-GitHub
+### Schnittstellenbeschreibung:
+-Als Schnittstelle nutzen wir eine PostgreSQL Datenbank, in der unsere Tabellen liegen. Außerdem gibt es die User-Eingaben der Mitarbeiter und Administratoren, die wir bei der Erstellung neuer Fitnesskurse benötigen. 
 ### Grobalgorithmus:
-Bei Bedarf wird der Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm dargestellt.
+-Bei Bedarf wird der Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm dargestellt.
