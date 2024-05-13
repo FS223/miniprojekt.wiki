@@ -65,6 +65,7 @@ Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einp
 **Beschreibung:**
 
 Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
+
 **Entwicklung:**
 - Visual Studio
 - C#
