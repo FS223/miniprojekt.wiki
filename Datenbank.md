@@ -40,10 +40,10 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 | Datenabfrage und -aktualisierung          | Korrekte Abfrage von Datensätzen   | Verwendung von SQL-Abfragen zur Überprüfung der Datenintegrität und -konsistenz. | Die Datensätze werden korrekt ausgegeben                        |
 | Datenintegrität und -konsistenz | Referenzielle Integrität zwischen Tabellen sicherstellen | Automatisierte Tests zur Automatisierung wiederkehrender Aufgaben und Identifizierung von Fehlern können eingesetzt werden. | Die Daten sind integer |
 
-### Organisatorisches und Technisches Umfeld
+## 4. Organisatorisches und Technisches Umfeld
 Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der Datenbank wird in Microsoft Visual Studio durchgeführt.
 
-## 4. Entwicklung:
+## 5. Entwicklung:
 * Visual Studio (Code)
 * C#
 * PostgreSQL
