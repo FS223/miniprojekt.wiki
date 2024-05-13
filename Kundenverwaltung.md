@@ -6,11 +6,10 @@ Das Fitnessstudio „Kraftklub“, welches Deutschland weit in 4 verschiedenen S
 Zum derzeitigen Zeitpunkt verwalten die verschiedenen Standorte dezentralisiert die Verwaltung der benannten Prozessabläufe selbstständig.
 Das Ziel des Projektes ist es eine effiziente Verwaltungssoftware zu erstellen, aufgrund von welcher betrieblichen Abläufen langfristig optimiert und Ressourcen effektiver verwaltet werden können.
 Die Teilanwendung, welche von unserer Untergruppe entwickelt wird behandelt den Themenbereich der Kundenverwaltung.
-Dieser Themenbereich beinhaltet die Erfassung der Stammdaten von Kunden und die Verwaltung von Stammdaten aus Sicht des Users, sowie der Admins.
+Dieser Themenbereich beinhaltet die Erfassung der Stammdaten von Kunden, Erstellen einer Homepage und die Verwaltung von Stammdaten aus Sicht des Users, sowie der Admins.<br>
 Nicht unter diesen Themenbereich fallend ist die Erstellung einer Login-/Registrierungs-Maske, sowie die ursprüngliche Aufnahme von Login-Daten.
 
 ## 2. Anforderungen
-Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrieblichen Abläufe zu optimieren und Ressourcen effektiver zu verwalten.
 ### 2.1 Muss Ziele
 - Festlegen von Stammdaten
 - Bearbeitung von Stammdaten via User-Ansicht
@@ -34,6 +33,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Verwaltung der Kundenstammdaten: Erfassung und Bearbeitung von Kundendaten aus der Perspektive des Personals und der Administratoren.
 - Dashboard für Benutzer: Bereitstellung eines benutzerfreundlichen Dashboards für die Mitglieder des Fitnessstudios. Hier können sie relevante Informationen wie ihren Mitgliedschaftsstatus einsehen.
 - Homepage: Integration einer Homepage, die den Mitgliedern Informationen über ihre Mitgliedschaft, sowie über das Fitnessstudio bietet.
+- Einstiegsseite: Bereitstellung von ersten Informationen für den User, sowie eine Möglichkeit sich einzuloggen.
 - Graphische Benutzeroberfläche: Bereitstellung einer intuitiven Oberfläche für das Personal und die Mitglieder, um einfach mit der Anwendung zu interagieren und relevante Informationen abzurufen.
 
 ### Zielgruppen:
