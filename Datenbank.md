@@ -46,9 +46,9 @@ Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischens
 ## 4. Entwicklung:
 * Visual Studio (Code)
 * C#
+* PostgreSQL
 ### Organisation:
 * GitHub
 ### Schnittstellenbeschreibung:
-* Als Schnittstelle nutzen wir eine PostgreSQL Datenbank, in der unsere Tabellen liegen. Außerdem gibt es die User-Eingaben der Mitarbeiter und Administratoren, die wir bei der Erstellung neuer Fitnesskurse benötigen. 
-### Grobalgorithmus:
-* Bei Bedarf wird der Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm dargestellt.
+* Als Schnittstelle nutzen wir eine PostgreSQL Datenbank, in der unsere Tabellen liegen. 
+
