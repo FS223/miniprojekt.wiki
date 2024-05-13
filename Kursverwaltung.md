@@ -4,13 +4,6 @@
 ### Problemstellung:
 Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt. Aktuell erfolgt die Kursverwaltung schriftlich auf Papier, was in vielerlei Hinsicht ineffizient und unsicher ist, da viel Papiermüll entsteht und die Dokumente sehr leicht verloren gehen können.
 
-### Anwendungsbereiche
-* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
-* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
-* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
-### Zielgruppe
-* Mitarbeiter und Administratoren des Fitnessstudios
-
 ### Anforderungen:
 **Mussziele**:
 - Anzeige einer einfachen Listenübersicht aller Kurse
@@ -33,6 +26,14 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 - Erstellung/ Verwaltung von Kundenkonten
 - Erstellung/ Verwaltung von Mitarbeiterkonten
 - Erstellung/ Verwaltung einer PostgreSQL-Datenbank
+
+## Produkteinsatz
+### Anwendungsbereiche
+* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
+* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
+* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
+### Zielgruppe
+* Mitarbeiter und Administratoren des Fitnessstudios
 
 ## Abgrenzung und Funktionsumfang
 Unser Projekt umfasst ausschließlich die Kursverwaltung. Dazu gehört die Erstellung und Implementierung eines Templates zur groben Listenübersicht aller Kurse, sowie ein Template zur Darstellung einer Detailansicht eines spezifischen Kurses. Die Kursklasse die wir erstellen, besteht aus Kursinformationen, Termindaten und eingetragenen Kunden. Der Mitarbeiter oder Administrator soll in der Lage sein neue Kurse zu erstellen oder bestehende Kurse bearbeiten zu können. Die bestehenden Kurse entnehmen wir der Datenbank und neue Kurse werden dort eingepflegt.
