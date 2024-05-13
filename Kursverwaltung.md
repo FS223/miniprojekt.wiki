@@ -62,6 +62,9 @@ Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einp
 ## Organisatorisches und Technisches Umfeld
  
 ### Verwendete Mittel
+**Beschreibung:**
+
+Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
 **Entwicklung:**
 - Visual Studio
 - C#
@@ -69,10 +72,6 @@ Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einp
 
 **Organisation:**
 - GitHub
- 
-**Beschreibung:**
-
-Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
 
 ## Schnittstellenbeschreibung:
 Als Schnittstelle nutzen wir eine PostgreSQL Datenbank, in der unsere Tabellen liegen. Außerdem gibt es die User-Eingaben der Mitarbeiter und Administratoren, die wir bei der Erstellung neuer Fitnesskurse benötigen.
