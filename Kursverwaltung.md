@@ -29,9 +29,9 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 
 ## Produkteinsatz
 ### Anwendungsbereiche
-* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
-* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
-* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
+* Kursübersicht:
+** Listenübersicht aller existierenden Kurse
+** Detailfenster zur Erstellung neuer Kurse
 ### Zielgruppe
 * Mitarbeiter und Administratoren des Fitnessstudios
 
