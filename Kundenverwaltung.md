@@ -124,7 +124,7 @@ Zu diesen Testverfahren zählen:
   <tr>
     <td>Übersichtlichkeit</td>
     <td>Jede Unterseite wird innerhalb von max. zehn Sekunden gefunden</td>
-    <td>Flache Struktur (maximal drei Klicks bis zum gesuchten Produkt usw.)</td>
+    <td>Flache Struktur (maximal drei Klicks bis zum gesuchten Produkt)</td>
     <td>Tests mit nicht Fachkundigen Personen</td>
   </tr>
   <tr>
