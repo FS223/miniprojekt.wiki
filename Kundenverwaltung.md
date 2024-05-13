@@ -73,12 +73,13 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 
 
 ## 5. Skizze der Benutzerführung
-![image](https://github.com/FS223/miniprojekt/assets/108408420/79d282e8-e95f-47cb-b073-f19d3e3aa35d)
-![image](https://github.com/FS223/miniprojekt/assets/108408420/81b4da91-b874-431e-bdf3-c551afeda636)
-![image](https://github.com/FS223/miniprojekt/assets/108408420/19522155-da21-47f8-93a2-874452252e64)
-![image](https://github.com/FS223/miniprojekt/assets/108408420/82a9aea7-48aa-45e0-93a6-2be481fcbc87)
-![image](https://github.com/FS223/miniprojekt/assets/108408420/6cb58369-e531-4b0e-bbf1-d0d332fb88ba)
-![image](https://github.com/FS223/miniprojekt/assets/108408420/75335baa-4627-4191-8e30-6dac7f28ce9c)
+![Landing page](https://github.com/FS223/miniprojekt/assets/108408420/22643420-de50-4684-be71-176ddb14e1a4)
+![Sign up](https://github.com/FS223/miniprojekt/assets/108408420/ffe86914-ef08-45e7-843f-768c05ef3f35)
+![Login](https://github.com/FS223/miniprojekt/assets/108408420/ed23a347-b447-44db-b268-97eb95962edc)
+![User View](https://github.com/FS223/miniprojekt/assets/108408420/ba59114d-a362-42de-8aed-74326a1b3dd9)
+![User View account 1](https://github.com/FS223/miniprojekt/assets/108408420/bea5c1a2-4ed6-4603-8da1-7ebae9145428)
+![Admin View](https://github.com/FS223/miniprojekt/assets/108408420/1faa9889-8f33-4894-81de-59078967790f)
+
 
 ## 6. Testplan
 Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
