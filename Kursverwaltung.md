@@ -30,6 +30,10 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 ### Zielgruppe
 * Mitarbeiter und Administratoren des Fitnessstudios
 
+## Datenmodell
+![Datenmodell](https://github.com/FS223/miniprojekt/assets/168530576/f96ac731-4139-4a61-aa1b-8bff0508fa98)
+
+
 ## 2. Anwendungsfalldiagramm
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
 
