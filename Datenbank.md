@@ -31,10 +31,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 ## 2. Datenbankmodell
 ![](https://github.com/FS223/miniprojekt/blob/main/Datenbankmodell.png)
 
-## 3. Skizze der Benutzerführung
-Eine einfache Skizze der Benutzeroberfläche wird erstellt, um die Navigation und Interaktionsmöglichkeiten für den Benutzer zu veranschaulichen.
-
-## 4. Testplan
+## 3. Testplan
 Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen können.
 | Was                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
