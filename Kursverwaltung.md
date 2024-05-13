@@ -66,11 +66,7 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
 | Übersichtlichkeit | Die Navigation zwischen Listenübersicht und Detailansicht erfolgt schnell | Übersichtliches und intuitives Design | Nutzertests mit Fachpersonal und Nichtbeteiligten + Vergleich |
 | Schnelle Ladezeit | Öffnen der einzelnen Ansichten in unter drei Sekunden | Sparsamer Einsatz von Bildern und geringe Zeitkomplexität (wenig Iteration) | Seiten-Aufrufzeit mit Stoppuhr messen |
-| In der Detailbearbeitung Details ändern und speichern           | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt                        |
-| Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                                                    |
-| Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                                             |
-| Eingabe von korrekten Daten                                     | Eingabevalidierung   | Black-Box-Test | Objekte werden mit korrekten Daten erstellt                                                       |
-| Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
+| Robustheit/ Zuverlässigkeit | Abstürze  und Fehler minimieren | Einsatz von Fehlerbehandlungsmechanismen und Nutzung von Fehlerlogs | Belastungs-/ Fehlertests mit Fachpersonal zur Prüfung der Stabilität |
 
 ## Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
