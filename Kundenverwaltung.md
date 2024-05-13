@@ -74,6 +74,9 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 
 ## 5. Skizze der Benutzerführung
 [Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
+![image](https://github.com/FS223/miniprojekt/assets/108408420/82a9aea7-48aa-45e0-93a6-2be481fcbc87)
+![image](https://github.com/FS223/miniprojekt/assets/108408420/6cb58369-e531-4b0e-bbf1-d0d332fb88ba)
+![image](https://github.com/FS223/miniprojekt/assets/108408420/75335baa-4627-4191-8e30-6dac7f28ce9c)
 
 ## 6. Testplan
 Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
