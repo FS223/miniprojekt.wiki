@@ -50,6 +50,7 @@ Wir sind nicht verantwortlich für die Kundenkonten, die wir in unsere Kurse ein
 ![image](https://github.com/FS223/miniprojekt/assets/155109510/315553c8-079a-4bdb-887b-7b44460e632d)
 
 ## Testplan
+Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen können.
 | Wie                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
 | Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
