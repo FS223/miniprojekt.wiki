@@ -22,6 +22,13 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 - Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern
 - Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht
 
+## Produkteinsatz
+# Anwendungsbereiche
+* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
+* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
+* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
+# Zielgruppe
+* Mitarbeiter und Administratoren des Fitnessstudios
 
 ## 2. Anwendungsfalldiagramm
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
@@ -67,6 +74,3 @@ Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischens
 ##_________________
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
-
-### Grobalgorithmus:
-[Wenn nötig, füge hier den Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm ein.]
