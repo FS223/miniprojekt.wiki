@@ -43,6 +43,9 @@ Wir sind nicht verantwortlich für die Kundenkonten, die wir in unsere Kurse ein
 ## Datenmodell
 ![Datenmodell](https://github.com/FS223/miniprojekt/assets/168530576/f96ac731-4139-4a61-aa1b-8bff0508fa98)
 
+## Softwarearchitektur
+Unsere Software benutzt die Model-View-ViewModel-Architektur. Die Models stellen jeweils eine Tabelle in der PostgreSQL-Datenbank dar. Es gibt nur zwei Fenster. Diese sind ein Login-Fenster und ein Dashboard-Fenster. Die Kursverwaltung wird auf einer Seite im Dashboard-Fenster dargestellt. Für die Kursverwaltung-Seite wird ein ViewModel bereitgestellt, welches die Schnittstelle zu den Models bildet. Wir implementieren ein Kurs-Model und ein Termin-Model.
+
 ## Anwendungsfalldiagramm
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
 
@@ -66,7 +69,7 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
 | Übersichtlichkeit | Die Navigation zwischen Listenübersicht und Detailansicht erfolgt schnell | Übersichtliches und intuitives Design | Nutzertests mit Fachpersonal und Nichtbeteiligten + Vergleich |
 | Schnelle Ladezeit | Öffnen der einzelnen Ansichten in unter drei Sekunden | Sparsamer Einsatz von Bildern und geringe Zeitkomplexität (wenig Iteration) | Seiten-Aufrufzeit mit Stoppuhr messen |
-| Robustheit/ Zuverlässigkeit | Abstürze  und Fehler minimieren | Einsatz von Fehlerbehandlungsmechanismen und Nutzung von Fehlerlogs | Belastungs-/ Fehlertests mit Fachpersonal zur Prüfung der Stabilität |
+| Robustheit/ Zuverlässigkeit | Abstürze  und Fehler minimieren | Einsatz von Fehlerbehandlungsmechanismen und Nutzung von Fehlerlogs | GUI-Tests zur Prüfung der Stabilität |
 
 ## Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
