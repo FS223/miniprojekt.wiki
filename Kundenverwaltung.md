@@ -78,7 +78,6 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 ![Login](https://github.com/FS223/miniprojekt/assets/108408420/ed23a347-b447-44db-b268-97eb95962edc)
 ![User View](https://github.com/FS223/miniprojekt/assets/108408420/ba59114d-a362-42de-8aed-74326a1b3dd9)
 ![User View account 1](https://github.com/FS223/miniprojekt/assets/108408420/bea5c1a2-4ed6-4603-8da1-7ebae9145428)
-![Admin View](https://github.com/FS223/miniprojekt/assets/108408420/1faa9889-8f33-4894-81de-59078967790f)
 
 
 ## 6. Testplan
