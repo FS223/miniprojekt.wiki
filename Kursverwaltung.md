@@ -61,6 +61,17 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 | Eingabe von korrekten Daten                                     | Eingabevalidierung   | Black-Box-Test | Objekte werden mit korrekten Daten erstellt                                                       |
 | Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
 
+### Qualitätsziele
+| Qualitätsziel                                                             | Qualitätskriterien       | Qualitätserreichung    | Qualitätskontrolle                                                                                |
+|-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
+| Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
+| Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                                            |
+| In der Detailbearbeitung Details ändern und speichern           | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt                        |
+| Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                                                    |
+| Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                                             |
+| Eingabe von korrekten Daten                                     | Eingabevalidierung   | Black-Box-Test | Objekte werden mit korrekten Daten erstellt                                                       |
+| Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
+
 ## Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 ![Klassendiagramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/98daa52f-a7ce-4c82-a3cb-a2eb23bf1dec)
