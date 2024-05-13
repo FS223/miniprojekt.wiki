@@ -96,7 +96,18 @@ Zu diesen Testverfahren zählen:
 
 ### Schnittstellenbeschreibung:
 [Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
+Schnittstellen:
 
+REST-API
+Benutzeroberfläche
+Datenbankschnittstelle
+Methoden:
+
+Stammdaten von Kunden erfassen und bearbeiten
+Benutzer-Dashboard und Homepage anzeigen
+Mitgliedschaftsstatus, gebuchte Kurse und Guthaben einsehen
+Kurse auswählen und Guthaben verwalten
+Konto löschen (mit Administratorgenehmigung)
 ### Grobalgorithmus:
 
 
