@@ -21,27 +21,25 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Erstellen von graphischer Oberfläche
 
 ### 2.3 Kann Ziele
-- Auswählen von Kursen
 - Guthaben einsehen/verwalten
 - Mitgliedschaftsverwaltung
 
 ### 2.4 Abgrenzungskriterien
 - Login-/ Registrierungs-Maske für den User erstellen
-- Erstellen von Kursen
 
 ## 3. Produkteinsatz:
 
 ### Anwendungsbereiche:
 
 - Verwaltung der Kundenstammdaten: Erfassung und Bearbeitung von Kundendaten aus der Perspektive des Personals und der Administratoren.
-- Dashboard für Benutzer: Bereitstellung eines benutzerfreundlichen Dashboards für die Mitglieder des Fitnessstudios. Hier können sie relevante Informationen wie ihren Mitgliedschaftsstatus oder gebuchte Kurse einsehen.
-- Homepage: Integration einer Homepage, die den Mitgliedern Informationen über das Fitnessstudio, Kursangebote, Öffnungszeiten usw. bietet.
+- Dashboard für Benutzer: Bereitstellung eines benutzerfreundlichen Dashboards für die Mitglieder des Fitnessstudios. Hier können sie relevante Informationen wie ihren Mitgliedschaftsstatus einsehen.
+- Homepage: Integration einer Homepage, die den Mitgliedern Informationen über ihre Mitgliedschaft, sowie über das Fitnessstudio bietet.
 - Graphische Benutzeroberfläche: Bereitstellung einer intuitiven Oberfläche für das Personal und die Mitglieder, um einfach mit der Anwendung zu interagieren und relevante Informationen abzurufen.
 
 ### Zielgruppen:
 
 - Personal des Fitnessstudios: Administratoren und Mitarbeiter, die für die Verwaltung der Kundendaten und betrieblichen Abläufe verantwortlich sind.
-- Mitglieder des Fitnessstudios: Personen, die Mitglieder im Fitnessstudio sind und die Anwendung nutzen, um sich für Kurse anzumelden, ihren Kontostand einzusehen oder ihre persönlichen Daten zu aktualisieren.
+- Mitglieder des Fitnessstudios: Personen, die Mitglieder im Fitnessstudio sind und die Anwendung nutzen, um ihren Kontostand einzusehen oder ihre persönlichen Daten zu aktualisieren.
 
 ### Betriebsbedingungen:
 
@@ -106,8 +104,8 @@ Methoden:
 
 - Stammdaten von Kunden erfassen und bearbeiten
 - Benutzer-Dashboard und Homepage anzeigen
-- Mitgliedschaftsstatus, gebuchte Kurse und Guthaben einsehen
-- Kurse auswählen und Guthaben verwalten
+- Mitgliedschaftsstatus, Guthaben einsehen
+- Guthaben verwalten
 - Konto löschen (mit Administratorgenehmigung)
 
 ### Grobalgorithmus:
@@ -122,14 +120,14 @@ Methoden:
   </tr>
   <tr>
     <td>Datenkonsistenz</td>
-    <td>Sicherstellung der Datenkonsistenz </td>
-    <td>Begrenzte Anzahl sowie Kompression von Bildern und Grafiken</td>
-    <td>Aufrufen jeder Unterseite mit Stoppuhr</td>
+    <td>Sicherstellung der Datenkonsistenz, sowohl auf der Anwendungs-, wie auf der Datenbankebene</td>
+    <td>CRUD-Verfahren</td>
+    <td>Manuelles Überprüfen der Daten auf Anwendungsebene mit Datenbankebene</td>
   </tr>
   <tr>
     <td>Übersichtlichkeit</td>
     <td>Jede Unterseite ist innerhalb von maximal drei Klicks erreichbar</td>
-    <td>Flache Struktur (maximal drei Klicks bis zum gesuchten Produkt)</td>
+    <td>Flache Struktur</td>
     <td>Tests mit nicht Fachkundigen Personen</td>
   </tr>
   <tr>
