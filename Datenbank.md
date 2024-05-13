@@ -19,7 +19,13 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 Eine einfache Skizze der Benutzeroberfläche wird erstellt, um die Navigation und Interaktionsmöglichkeiten für den Benutzer zu veranschaulichen.
 
 ## 4. Testplan
-
+Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen können.
+| Was                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
+|-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
+| Datenbank-Setup | Datenbank installieren | Manuelle Installation | Die Datenbank wird installiert |        
+| Dateneingabe und -speicherung | Sicherstellen, dass Daten in die entsprechenden Tabellen gespeichert werden| Manuelle SQL-Abfragen | Alle Daten werden richtig abgespeichert                                            |
+| Datenabfrage und -aktualisierung          | Korrekte Abfrage von Datensätzen   | Verwendung von SQL-Abfragen zur Überprüfung der Datenintegrität und -konsistenz. | Die Datensätze werden korrekt ausgegeben                        |
+| Datenintegrität und -konsistenz | Referenzielle Integrität zwischen Tabellen sicherstellen | Automatisierte Tests zur Automatisierung wiederkehrender Aufgaben und Identifizierung von Fehlern können eingesetzt werden. | Die Daten sind integer |
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
