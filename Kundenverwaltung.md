@@ -29,22 +29,6 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Login-/ Registrierungs-Maske für den User erstellen
 - Erstellen von Kursen
 
-## 3. Produkteinsatz
-### 3.1 Anwendungsbereich
-- Kunden-Dashboard: Dem User wird ein Dashboard gestellt, anhand von dem er innerhalb unserer Umgebung, zwischen Seiten navigieren kann.
-- Gibt dem User die Möglichkeit, sein persönliches Profil zu verwalten. Dies umfasst Kontaktinformationen, Mitgliedschaftspläne, sowie Zahlungsdetails.
-- Stellt den Administratoren Tools zur Verfügung, mit denen sie Mitgliederdaten hinzufügen, verwalten und löschen können.
-
-### 3.2 Zielgruppe
-- Die Zielgruppe für die Teilanwendung sind Mitglieder, sowie Mitarbeiter des "Kraftklub" Fitnessstudios
-
-### 3.3 Betriebsbedingungen **(Muss noch bearbeitet werden)**
-- Desktop-Anwendung: Die Anwendung ist so entwickelt, dass sie auf Standard Windows PCs läuft und eine benutzerfreundliche Schnittstelle für Mitglieder und Mitarbeiter des Fitnessstudios bietet.
-- Prozess zur Genehmigung von Konto-Löschung: Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine administrative Genehmigung erforderlich. Wenn ein Fitnessstudio-Mitglied einen Antrag auf Kontolöschung stellt, fordert das System das admin auf, eine Genehmigung zu erteilen. Nach der Genehmigung wird das Konto des Mitglieds zusammen mit den zugehörigen Daten dauerhaft aus dem System gelöscht.
--Datensynchronisierung: Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
-
-
-
 ## 3. Produkteinsatz:
 
 ### Anwendungsbereiche:
