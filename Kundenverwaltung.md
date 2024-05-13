@@ -70,19 +70,14 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 ![image](https://github.com/FS223/miniprojekt/assets/147699780/9a036838-c5f8-43b8-befc-6e1426e58046)
 
 ### 4.4 Skizze der Benutzerführung
+#### Einstiegsseite:
 ![Landing page](https://github.com/FS223/miniprojekt/assets/39127305/eabe0dbe-7be6-4a7d-81c4-fed87de12a6b)
-![Sign up](https://github.com/FS223/miniprojekt/assets/39127305/bae21dfa-f78a-4e60-9eb0-b83087ee0b61)
-![Login](https://github.com/FS223/miniprojekt/assets/108408420/ed23a347-b447-44db-b268-97eb95962edc)
+#### Homepage:
 ![User View](https://github.com/FS223/miniprojekt/assets/108408420/ba59114d-a362-42de-8aed-74326a1b3dd9)
+#### Stammdatenansicht - User/Admin
 ![User View account 1](https://github.com/FS223/miniprojekt/assets/108408420/bea5c1a2-4ed6-4603-8da1-7ebae9145428)
+#### Stammdatenliste - Admin
 ![Admin View (2)](https://github.com/FS223/miniprojekt/assets/108408420/e805261d-011d-4ea4-bcf5-45c56260e983)
-
-- Stammdaten von Kunden erfassen und bearbeiten
-- Benutzer-Dashboard und Homepage anzeigen
-- Mitgliedschaftsstatus, Guthaben einsehen
-- Guthaben verwalten
-- Konto löschen (mit Administratorgenehmigung)
-
 
 ## 5. Abnahmekriterien/Testplan
 ### 5.1 Qualitätkriterien
@@ -107,24 +102,16 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
   </tr>
   <tr>
     <td>Zuverlässigkeit</td>
-    <td>Minimierung von Abstürzen und Fehlern</td>
+    <td>Vermeidung von Abstürzen und Fehlern</td>
     <td>Implementierung von Fehlerbehandlungsmechanismen und Protokollierung von Ausnahmen</td>
     <td>Durchführung von Systemtests zur Überprüfung der Stabilität und Fehlerfreiheit, Analyse von Fehlerprotokollen und Ausnahmelogs</td>
   </tr>
 </table>
 
 ### 5.2 Testplan
-Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
-Zu diesen Testverfahren zählen:
+Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von Testverfahren.
+Diese Testverfahren sind:
 - GUI-Tests
   - Anforderung: Sicherstellung der Funktionalität der GUI-Elemente unter verschiedensten Bedingungen
   - Umsetzung: Manuelle Test, durchgeführt von ausgewählten Testpersonen.
                Datenbank auf Funktion testen und bei gegebenen Fehlern eine passende Fehlermeldung via MessageBox ausgeben.
-  - Hilfsmittel: Postman um Datenbankabfragen zu simulieren
-
-- Unit-Tests
-  - Anforderung: Sicherstellung der Übersetzung der Daten der Datenbank in den jeweiligen C# Klassen
-  - Umsetzung: Definierung der Datenbanktabellen in C# Klassen
-               Übersetzer der Datenbank-Outputs implementieren
-               Unit-Tests für definierte Testfälle festlegen
-  - Hilfsmittel: Visual Studio 2022, MSTest
