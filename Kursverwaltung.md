@@ -62,7 +62,7 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 | Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
 
 ### Qualitätsziele
-| Qualitätsziel                                                             | Qualitätskriterien       | Qualitätserreichung    | Qualitätskontrolle                                                                                |
+| Qualitätsziel | Qualitätskriterien | Qualitätserreichung | Qualitätskontrolle |
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
 | Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
 | Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                                            |
