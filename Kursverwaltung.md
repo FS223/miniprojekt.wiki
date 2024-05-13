@@ -29,11 +29,15 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 - Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern
 - Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht
 
+**Abgrenzung**:
+- Erstellung einer Kundenklasse
+- Erstellung einer Datenbank
+
 ## Datenmodell
 ![Datenmodell](https://github.com/FS223/miniprojekt/assets/168530576/f96ac731-4139-4a61-aa1b-8bff0508fa98)
 
 ## Abgrenzung und Funktionsumfang
-Unser Projekt umfasst ausschließlich die Kursverwaltung. Dazu gehört die Erstellung und Implementierung eines Templates zur groben Listenübersicht aller Kurse, sowie ein Template zur Darstellung einer Detailansicht eines spezifischen Kurses. Die Kursklasse die wir erstellen, besteht aus Kursinformationen, Termindaten und eingetragenen Kunden. Der Kunde soll in der Lage sein neue Kurse erstellen oder bestehende Kurse bearbeiten zu können. Die bestehenden Kurse entnehmen wir der Datenbank und neue Kurse werden dort eingepflegt.
+Unser Projekt umfasst ausschließlich die Kursverwaltung. Dazu gehört die Erstellung und Implementierung eines Templates zur groben Listenübersicht aller Kurse, sowie ein Template zur Darstellung einer Detailansicht eines spezifischen Kurses. Die Kursklasse die wir erstellen, besteht aus Kursinformationen, Termindaten und eingetragenen Kunden. Der Mitarbeiter oder Administrator soll in der Lage sein neue Kurse zu erstellen oder bestehende Kurse bearbeiten zu können. Die bestehenden Kurse entnehmen wir der Datenbank und neue Kurse werden dort eingepflegt.
 Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einpflegen, da der Bereich Kundenverwaltung von einem anderem Team übernommen wird. Das selbe gilt für die Datenbank auf die wir zugreifen.
 
 ## Anwendungsfalldiagramm
