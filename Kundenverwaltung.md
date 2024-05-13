@@ -57,13 +57,6 @@ Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine admin
 
 Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
-
-
-
-
-
-
-
 ## 4. Anwendungsfalldiagramm
 ### 4.1 Anwendungsfalldiagramm - User-Sicht
 ![Kundenverwaltung_1](https://github.com/FS223/miniprojekt/assets/147699780/c5385683-8dae-4f11-a7ae-f7e648e2c2d1)
@@ -115,14 +108,14 @@ Zu diesen Testverfahren zählen:
     <th>Qualitätskontrolle</th>
   </tr>
   <tr>
-    <td>Geringe Ladezeit</td>
-    <td>Maximal drei Sekunden bei handelsüblichem Anschluss</td>
+    <td>Datenkonsistenz</td>
+    <td>Sicherstellung der Datenkonsistenz </td>
     <td>Begrenzte Anzahl sowie Kompression von Bildern und Grafiken</td>
     <td>Aufrufen jeder Unterseite mit Stoppuhr</td>
   </tr>
   <tr>
     <td>Übersichtlichkeit</td>
-    <td>Jede Unterseite wird innerhalb von max. zehn Sekunden gefunden</td>
+    <td>Jede Unterseite ist innerhalb von maximal drei Klicks erreichbar</td>
     <td>Flache Struktur (maximal drei Klicks bis zum gesuchten Produkt)</td>
     <td>Tests mit nicht Fachkundigen Personen</td>
   </tr>
