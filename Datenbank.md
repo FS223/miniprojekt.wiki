@@ -12,8 +12,8 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 - Verwaltung von Mitarbeiterdaten und Arbeitszeiten
 - Planung und Organisation von Kursen und Workshops
 
-## 2. Anwendungsfalldiagramm
-Das Anwendungsfalldiagramm zeigt die Interaktionen zwischen Benutzern und dem System, einschließlich der Funktionen zur Kundenverwaltung, Abrechnung, Geräteverwaltung und Auswertung von Nutzerdaten.
+## 2. Datenbankmodell
+![](https://github.com/FS223/miniprojekt/blob/main/Datenbankmodell.png)
 
 ## 3. Skizze der Benutzerführung
 Eine einfache Skizze der Benutzeroberfläche wird erstellt, um die Navigation und Interaktionsmöglichkeiten für den Benutzer zu veranschaulichen.
