@@ -64,8 +64,8 @@ Unten aufzufinden sind Funktionen und wie wir deren Funktionalität testen könn
 ### Qualitätsziele
 | Qualitätsziel | Qualitätskriterien | Qualitätserreichung | Qualitätskontrolle |
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
-| Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
-| Kursdetails aufrufen                                            | Kursdetails anzeigen | Black-Box-Test | Alle Informationen des Kurses werden korrekt angezeigt                                            |
+| Übersichtlichkeit | Die Navigation zwischen Listenübersicht und Detailansicht erfolgt schnell | Übersichtliches und intuitives Design | Nutzertests mit Fachpersonal und Nichtbeteiligten + Vergleich |
+| Schnelle Ladezeit | Öffnen der einzelnen Ansichten in unter drei Sekunden | Sparsamer Einsatz von Bildern und geringe Zeitkomplexität (wenig Iteration) | Seiten-Aufrufzeit mit Stoppuhr messen |
 | In der Detailbearbeitung Details ändern und speichern           | Kursdetails ändern   | Black-Box-Test | Die Details wurden geändert und werden in der Übersicht geändert angezeigt                        |
 | Löschen-Knopf beim Kurs drücken                                 | Kurs löschen         | Black-Box-Test | Kurs wird nicht mehr angezeigt                                                                    |
 | Auf Hinzufügen-Knopf drücken, Details ausfüllen und abspeichern | Kurs hinzufügen      | Black-Box-Test | Neuer Kurs mit korrekten Informationen wird angezeigt                                             |
