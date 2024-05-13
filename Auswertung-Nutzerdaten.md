@@ -73,14 +73,11 @@ Im Hinblick auf das Design der Benutzeroberfläche erwarten wir eine ansprechend
 4. Wiederhole Schritt 2. und 3. für die Kundenansicht.
 
 ## 5. Darstellung des geplanten Systems
-### Klassendiagramm/ERM:
-[Hier fügst du das Klassendiagramm oder das Entity-Relationship-Modell ein, das die Struktur und Beziehungen der Systemkomponenten zeigt.]
+### Darstellung der Auslastungsanalyse
+![image](https://github.com/FS223/miniprojekt/assets/110029627/6afbd16c-7a8b-4689-8df3-2bd9c78f6f7b)
+###
 
-### Schnittstellenbeschreibung:
-[Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
 
-### Grobalgorithmus:
-[Wenn nötig, füge hier den Grobalgorithmus der Kernalgorithmen als Pseudo-Code, PAP, Struktogramm oder Aktivitätsdiagramm ein.]
 
 ## 6. Organisatorisches und Technisches Umfeld
 Unsere Software wird in C# entwickelt, einer leistungsstarken und vielseitigen Programmiersprache, die es uns ermöglicht, robuste und skalierbare Anwendungen zu erstellen. Wir setzen dabei auf das .NET 7-Framework, das uns eine umfassende Funktionalität bietet und die Entwicklung effizienter und wartbarer Code ermöglicht.
