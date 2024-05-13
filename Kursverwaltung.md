@@ -63,9 +63,7 @@ Wir sind nicht verantwortlich für die Kundenkonten, die wir in unsere Kurse ein
 ![Klassendiagramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/98daa52f-a7ce-4c82-a3cb-a2eb23bf1dec)
 
 ## Organisatorisches und Technisches Umfeld
- 
-### Verwendete Mittel
-**Beschreibung:**
+ **Beschreibung:**
 
 Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
 
