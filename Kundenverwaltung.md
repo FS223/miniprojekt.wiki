@@ -56,14 +56,20 @@ Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine admin
 Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
 ## 4. Anwendungsfalldiagramm
-### 4.1 Anwendungsfalldiagramm - User-Sicht
+### 4.1 Softwarearchitektur
+![image](https://github.com/FS223/miniprojekt/assets/147699780/087581d7-72f4-4d24-aa77-c603ff8c67e0)
+
+### 4.2 Anwendungsfalldiagramm 
+#### User-Sicht
 ![Kundenverwaltung_1](https://github.com/FS223/miniprojekt/assets/147699780/c5385683-8dae-4f11-a7ae-f7e648e2c2d1)
 
-### 4.2 Anwendungsfalldiagramm - Admin-Sicht
+#### Admin-Sicht
 ![Kundenverwaltung_2](https://github.com/FS223/miniprojekt/assets/147699780/aed1707e-59b2-4431-a568-c7f3532e9b5d)
 
+### 4.3 Datenmodell
+![image](https://github.com/FS223/miniprojekt/assets/147699780/9a036838-c5f8-43b8-befc-6e1426e58046)
 
-## 5. Skizze der Benutzerführung
+### 4.4 Skizze der Benutzerführung
 ![Landing page](https://github.com/FS223/miniprojekt/assets/108408420/22643420-de50-4684-be71-176ddb14e1a4)
 ![Sign up](https://github.com/FS223/miniprojekt/assets/108408420/ffe86914-ef08-45e7-843f-768c05ef3f35)
 ![Login](https://github.com/FS223/miniprojekt/assets/108408420/ed23a347-b447-44db-b268-97eb95962edc)
@@ -71,46 +77,15 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 ![User View account 1](https://github.com/FS223/miniprojekt/assets/108408420/bea5c1a2-4ed6-4603-8da1-7ebae9145428)
 ![Admin View (2)](https://github.com/FS223/miniprojekt/assets/108408420/e805261d-011d-4ea4-bcf5-45c56260e983)
 
-
-## 6. Testplan
-Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
-Zu diesen Testverfahren zählen:
-- GUI-Tests
-  - Anforderung: Sicherstellung der Funktionalität der GUI-Elemente unter verschiedensten Bedingungen
-  - Umsetzung: Manuelle Test, durchgeführt von ausgewählten Testpersonen.
-               Datenbank auf Funktion testen und bei gegebenen Fehlern eine passende Fehlermeldung via MessageBox ausgeben.
-  - Hilfsmittel: Postman um Datenbankabfragen zu simulieren
-
-- Unit-Tests
-  - Anforderung: Sicherstellung der Übersetzung der Daten der Datenbank in den jeweiligen C# Klassen
-  - Umsetzung: Definierung der Datenbanktabellen in C# Klassen
-               Übersetzer der Datenbank-Outputs implementieren
-               Unit-Tests für definierte Testfälle festlegen
-  - Hilfsmittel: Visual Studio 2022, MSTest
-
-## 7. Darstellung des geplanten Systems
-### Klassendiagramm/ERM:
-![minip drawio](https://github.com/FS223/miniprojekt/assets/108408420/c09af419-3f74-4659-bf72-8b2ddcd25d8f)
-
-### Schnittstellenbeschreibung:
-[Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
-Schnittstellen:
-
-- REST-API
-- Benutzeroberfläche
-- Datenbankschnittstelle
-
-Methoden:
-
 - Stammdaten von Kunden erfassen und bearbeiten
 - Benutzer-Dashboard und Homepage anzeigen
 - Mitgliedschaftsstatus, Guthaben einsehen
 - Guthaben verwalten
 - Konto löschen (mit Administratorgenehmigung)
 
-### Grobalgorithmus:
 
-
+## 5. Abnahmekriterien/Testplan
+### 5.1 Qualitätkriterien
 <table>
   <tr>
     <th>Qualitätsziel</th>
@@ -138,3 +113,18 @@ Methoden:
   </tr>
 </table>
 
+### 5.2 Testplan
+Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen wir diese anhand von verschiedensten Testverfahren.
+Zu diesen Testverfahren zählen:
+- GUI-Tests
+  - Anforderung: Sicherstellung der Funktionalität der GUI-Elemente unter verschiedensten Bedingungen
+  - Umsetzung: Manuelle Test, durchgeführt von ausgewählten Testpersonen.
+               Datenbank auf Funktion testen und bei gegebenen Fehlern eine passende Fehlermeldung via MessageBox ausgeben.
+  - Hilfsmittel: Postman um Datenbankabfragen zu simulieren
+
+- Unit-Tests
+  - Anforderung: Sicherstellung der Übersetzung der Daten der Datenbank in den jeweiligen C# Klassen
+  - Umsetzung: Definierung der Datenbanktabellen in C# Klassen
+               Übersetzer der Datenbank-Outputs implementieren
+               Unit-Tests für definierte Testfälle festlegen
+  - Hilfsmittel: Visual Studio 2022, MSTest
