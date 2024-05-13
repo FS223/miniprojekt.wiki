@@ -70,8 +70,8 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 ![image](https://github.com/FS223/miniprojekt/assets/147699780/9a036838-c5f8-43b8-befc-6e1426e58046)
 
 ### 4.4 Skizze der Benutzerführung
-![Landing page](https://github.com/FS223/miniprojekt/assets/108408420/22643420-de50-4684-be71-176ddb14e1a4)
-![Sign up](https://github.com/FS223/miniprojekt/assets/108408420/ffe86914-ef08-45e7-843f-768c05ef3f35)
+![Landing page](https://github.com/FS223/miniprojekt/assets/39127305/eabe0dbe-7be6-4a7d-81c4-fed87de12a6b)
+![Sign up](https://github.com/FS223/miniprojekt/assets/39127305/bae21dfa-f78a-4e60-9eb0-b83087ee0b61)
 ![Login](https://github.com/FS223/miniprojekt/assets/108408420/ed23a347-b447-44db-b268-97eb95962edc)
 ![User View](https://github.com/FS223/miniprojekt/assets/108408420/ba59114d-a362-42de-8aed-74326a1b3dd9)
 ![User View account 1](https://github.com/FS223/miniprojekt/assets/108408420/bea5c1a2-4ed6-4603-8da1-7ebae9145428)
