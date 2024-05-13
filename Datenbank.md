@@ -19,7 +19,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 Eine einfache Skizze der Benutzeroberfläche wird erstellt, um die Navigation und Interaktionsmöglichkeiten für den Benutzer zu veranschaulichen.
 
 ## 4. Testplan
-Es wird ein Testplan entwickelt, der festlegt, wie das System getestet wird, einschließlich der zu testenden Funktionen, Testmethoden und Erfolgskriterien.
+
 
 ## 5. Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
