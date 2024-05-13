@@ -1,8 +1,15 @@
 # Mini-Pflichtenheft: Kursverwaltung
 
-## 1. Problemstellung und Anforderungen
+## Problemstellung und Anforderungen
 ### Problemstellung:
 Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 Standorten und etwa 50 Mitarbeitern, hat uns, die FS223 GmbH & Co. KG, mit der Entwicklung einer Software zur Erstellung und Verwaltung von Fitnesskursen beauftragt. Aktuell erfolgt die Kursverwaltung schriftlich auf Papier, was in vielerlei Hinsicht ineffizient und unsicher ist, da viel Papiermüll entsteht und die Dokumente sehr leicht verloren gehen können.
+
+### Anwendungsbereiche
+* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
+* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
+* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
+### Zielgruppe
+* Mitarbeiter und Administratoren des Fitnessstudios
 
 ### Anforderungen:
 **Mussziele**:
@@ -22,25 +29,17 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 - Kursabbruch-Benachrichtigung bei nicht genügend Kursteilnehmern
 - Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht
 
-## Produkteinsatz
-### Anwendungsbereiche
-* Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
-* Verwaltungsfenster zur Erstellung neuer Fitnesskurse
-* Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
-### Zielgruppe
-* Mitarbeiter und Administratoren des Fitnessstudios
-
 ## Datenmodell
 ![Datenmodell](https://github.com/FS223/miniprojekt/assets/168530576/f96ac731-4139-4a61-aa1b-8bff0508fa98)
 
 
-## 2. Anwendungsfalldiagramm
+## Anwendungsfalldiagramm
 ![Kursverwaltung Use Case](https://github.com/FS223/miniprojekt/assets/168530576/99451020-4514-41b3-a4e2-8dc809eb9d30)
 
-## 3. Skizze der Benutzerführung
+## Skizze der Benutzerführung
 ![image](https://github.com/FS223/miniprojekt/assets/155109510/315553c8-079a-4bdb-887b-7b44460e632d)
 
-## 4. Testplan
+## Testplan
 | Wie                                                             | Funktionalität       | Testmethode    | Erwarteter Ausgang                                                                                |
 |-----------------------------------------------------------------|----------------------|----------------|---------------------------------------------------------------------------------------------------|
 | Seite mit der Kursliste aufrufen                                | Kursliste anzeigen   | Black-Box-Test | Alle Kurse aus der Datenbank werden angezeigt                                                     |
@@ -51,16 +50,16 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 | Eingabe von korrekten Daten                                     | Eingabevalidierung   | Black-Box-Test | Objekte werden mit korrekten Daten erstellt                                                       |
 | Eingabe von inkompatiblen/ unsinnigen Daten                     | Eingabevalidierung   | Black-Box-Test | Objekte werden nicht erstellt und Fehler werden angezeigt bzw. eine andere Eingabe wird gefordert |
 
-## 5. Darstellung des geplanten Systems
+## Darstellung des geplanten Systems
 ### Klassendiagramm/ERM:
 ![Klassendiagramm Kursverwaltung](https://github.com/FS223/miniprojekt/assets/155109510/98daa52f-a7ce-4c82-a3cb-a2eb23bf1dec)
 
 
-## 6. Abgrenzung und Funktionsumfang
+## Abgrenzung und Funktionsumfang
 Unser Projekt umfasst ausschließlich die Kursverwaltung. Dazu gehört die Erstellung und Implementierung eines Templates zur groben Listenübersicht aller Kurse, sowie ein Template zur Darstellung einer Detailansicht eines spezifischen Kurses. Die Kursklasse die wir erstellen, besteht aus Kursinformationen, Termindaten und eingetragenen Kunden. Der Kunde soll in der Lage sein neue Kurse erstellen oder bestehende Kurse bearbeiten zu können. Die bestehenden Kurse entnehmen wir der Datenbank und neue Kurse werden dort eingepflegt.
 Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einpflegen, da der Bereich Kundenverwaltung von einem anderem Team übernommen wird. Das selbe gilt für die Datenbank auf die wir zugreifen.
 
-## 7. Organisatorisches und Technisches Umfeld
+## Organisatorisches und Technisches Umfeld
  
 ### Verwendete Mittel
 **Entwicklung:**
@@ -75,6 +74,5 @@ Wir sind nicht verantwortlich für die Kundendaten, die wir in unsere Kurse einp
 
 Zur Organisation wird ein GitHub Repository verwendet indem sowohl die Zwischenstände der Applikation, als auch die Rahmenbedingungen und organisatorischen Informationen gespeichert werden. Die Entwicklung der C# WPF-Anwendung wird in Microsoft Visual Studio durchgeführt. 
 
-##_________________
-### Schnittstellenbeschreibung:
-[Hier beschreibst du die geplanten Schnittstellen und Methoden des Systems, die verwendet werden sollen, um auf die Funktionalitäten zuzugreifen.]
+## Schnittstellenbeschreibung:
+Als Schnittstelle nutzen wir eine PostgreSQL Datenbank, in der unsere Tabellen liegen. Außerdem gibt es die User-Eingaben der Mitarbeiter und Administratoren, die wir bei der Erstellung neuer Fitnesskurse benötigen.
