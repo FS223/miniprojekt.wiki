@@ -23,11 +23,11 @@ Die in Deutschland ansässige Fitnessstudiokette "Kraftklub", bestehend aus 4 St
 - Mehrere Kurse auf einmal löschen mithilfe von Checkboxen auf der Listenübersicht
 
 ## Produkteinsatz
-# Anwendungsbereiche
+### Anwendungsbereiche
 * Darstellung aller existierenden Kurse als Übersicht für die  Mitarbeiter
 * Verwaltungsfenster zur Erstellung neuer Fitnesskurse
 * Zuordnungsübersicht der Mitglieder (Kunden) zu den jeweiligen Kursen
-# Zielgruppe
+### Zielgruppe
 * Mitarbeiter und Administratoren des Fitnessstudios
 
 ## 2. Anwendungsfalldiagramm
