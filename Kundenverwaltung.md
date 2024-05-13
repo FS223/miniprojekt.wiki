@@ -73,7 +73,9 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 
 
 ## 5. Skizze der Benutzerführung
-[Hier zeichnest du eine einfache Skizze der Benutzeroberfläche und erklärst kurz die Navigation und die Interaktionsmöglichkeiten für den Benutzer.]
+![image](https://github.com/FS223/miniprojekt/assets/108408420/79d282e8-e95f-47cb-b073-f19d3e3aa35d)
+![image](https://github.com/FS223/miniprojekt/assets/108408420/81b4da91-b874-431e-bdf3-c551afeda636)
+![image](https://github.com/FS223/miniprojekt/assets/108408420/19522155-da21-47f8-93a2-874452252e64)
 ![image](https://github.com/FS223/miniprojekt/assets/108408420/82a9aea7-48aa-45e0-93a6-2be481fcbc87)
 ![image](https://github.com/FS223/miniprojekt/assets/108408420/6cb58369-e531-4b0e-bbf1-d0d332fb88ba)
 ![image](https://github.com/FS223/miniprojekt/assets/108408420/75335baa-4627-4191-8e30-6dac7f28ce9c)
