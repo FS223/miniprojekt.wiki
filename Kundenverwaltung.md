@@ -98,7 +98,7 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
     <td>Übersichtlichkeit</td>
     <td>Jede Unterseite ist innerhalb von maximal drei Klicks erreichbar</td>
     <td>Flache Struktur</td>
-    <td>Tests mit nicht Fachkundigen Personen</td>
+    <td>Tests mit nicht fachkundigen Personen</td>
   </tr>
   <tr>
     <td>Zuverlässigkeit</td>
