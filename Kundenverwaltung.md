@@ -55,7 +55,7 @@ Für Fitnessstudio-Mitglieder, die ihre Konten löschen möchten, ist eine admin
 
 Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendungen und sorgt so für Einheitlichkeit und Genauigkeit.
 
-## 4. Anwendungsfalldiagramm
+## 4. Funktionale Anforderungen
 ### 4.1 Softwarearchitektur
 ![image](https://github.com/FS223/miniprojekt/assets/147699780/087581d7-72f4-4d24-aa77-c603ff8c67e0)
 
