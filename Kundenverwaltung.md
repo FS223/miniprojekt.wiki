@@ -57,7 +57,8 @@ Gewährleistet die Echtzeit-Synchronisation von Mitgliederdaten zwischen Anwendu
 
 ## 4. Funktionale Anforderungen
 ### 4.1 Softwarearchitektur
-![image](https://github.com/FS223/miniprojekt/assets/147699780/087581d7-72f4-4d24-aa77-c603ff8c67e0)
+![minip drawio (2)](https://github.com/FS223/miniprojekt/assets/108408420/9fed47fa-2da7-4466-9bfd-476767e222db)
+![minip drawio (1)](https://github.com/FS223/miniprojekt/assets/108408420/a89b2c93-f921-4dbe-8867-cf470310e67d)
 
 ### 4.2 Anwendungsfalldiagramm 
 #### User-Sicht
