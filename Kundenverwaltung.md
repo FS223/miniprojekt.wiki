@@ -1,3 +1,7 @@
+
+![minip drawio (3)](https://github.com/FS223/miniprojekt/assets/108408420/fced28a9-a948-49bb-b45a-4ac78005d6cf)
+
+
 # Mini-Pflichtenheft: [Miniprojekt/Kundenverwaltung]
 
 ## 1. Problemstellung und Anforderungen
