@@ -113,5 +113,5 @@ Aufgrund der Wichtigkeit der erhöhten Sicherheit unserer Teilanwendung, testen 
 Diese Testverfahren sind:
 - GUI-Tests
   - Anforderung: Sicherstellung der Funktionalität der GUI-Elemente unter verschiedensten Bedingungen
-  - Umsetzung: Manuelle Test, durchgeführt von ausgewählten Testpersonen.
+  - Umsetzung: Manuelle Tests, durchgeführt von ausgewählten Testpersonen.
                Datenbank auf Funktion testen und bei gegebenen Fehlern eine passende Fehlermeldung via MessageBox ausgeben.
