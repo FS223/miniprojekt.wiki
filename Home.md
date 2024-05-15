@@ -26,7 +26,7 @@ Das Projekt soll in Gruppen zu je drei/vier Personen durchgeführt werden.
 
 - **Marcel** [@AdmiralCM](https://github.com/AdmiralCM)
 - Steven [@StevoMc](https://github.com/StevoMc)
-- Maxi
+- Maxi [@Auty411](https://github.com/machedasnurfürnenscreenshot)
 - Nady [@Iskuzmi](https://github.com/Iskuzmi)
 
 **Dokumentation:** [Pflichtenheft](./Dokumentation/Mini-Pflichtenhefte/Datenbank.md)
