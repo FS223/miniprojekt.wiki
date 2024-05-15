@@ -1,4 +1,4 @@
-# Mini-Pflichtenheft: [Miniprojekt/Kundenverwaltung]
+# Pflichtenheft: [Miniprojekt/Kundenverwaltung]
 
 ## 1. Problemstellung und Anforderungen
 ### Problemstellung:
