@@ -11,29 +11,21 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 1. Gewährleistung der Einhaltung aller Datenschutzbestimmungen und Sicherheitsstandards bei der Erfassung und Verwaltung von Kundendaten.
 2. Fehlerfreie Abwicklung aller Zahlungen und Rechnungsstellung gemäß den geltenden gesetzlichen Vorschriften.
 3. Minimierung von Ausfallzeiten durch präventive Wartung und schnelle Reparaturen auf weniger als 5% pro Monat.
-4. Identifizierung von Trends und Mustern in den Trainingsdaten zur Optimierung der Mitgliedererfahrung und -ergebnisse.
-5. Einhaltung aller arbeitsrechtlichen Vorschriften und Gewährleistung eines transparenten und gerechten Arbeitszeitmanagements.
-6. Sicherstellung einer reibungslosen Durchführung aller Kurse und Workshops unter Berücksichtigung der Bedürfnisse und Interessen der Teilnehmer.
-7. Aufsetzen einer funktionalen Datenbank
-8. Bereitstellen der Schnittstelle für die Benutzerauthentifizierung
+4. Aufsetzen einer funktionalen Datenbank
+5. Bereitstellen der Schnittstelle für die Benutzerauthentifizierung
 
 ### Soll-Ziele:
 
 1. Sicherstellung, dass 95% der Kundendaten korrekt und vollständig erfasst und in der Datenbank verwaltet werden, bis zum Ende des laufenden Jahres.
 2. Automatisierung der Rechnungsstellung und Zahlungsabwicklung für mindestens 80% der Kunden bis zum Ende des laufenden Quartals.
-3. Implementierung eines Wartungsplans, der sicherstellt, dass alle Fitnessgeräte regelmäßig gewartet und in gutem Zustand gehalten werden, bis zum Ende des laufenden Quartals.
-4. Analyse und Berichterstattung über Mitgliederaktivitäten und -fortschritte auf monatlicher Basis bis zum Ende des laufenden Quartals.
-5. Überwachung und Verwaltung der Arbeitszeiten aller Mitarbeiter mittels Zeiterfassungssystem bis zum Ende des laufenden Quartals.
-6. Organisation von mindestens zwei neuen Workshops oder Kursen pro Quartal, basierend auf Kundenfeedback und Markttrends.
-7. Jede Abteilung soll spezifische Rollen/Rechte auf der Datenbank haben
+3. Jede Abteilung soll spezifische Rollen/Rechte auf der Datenbank haben
 
 ### Kann-Ziele:
 
-1. Implementierung eines benutzerfreundlichen Systems zur Erfassung und Aktualisierung von Kundendaten bis zum Ende des nächsten Quartals.
-2. Integration einer sicheren Online-Zahlungsplattform bis zum Ende des nächsten Monats.
-3. Einrichtung einer digitalen Plattform zur Verwaltung von Mitarbeiterdaten bis zum Ende des nächsten Monats.
-4. Erstellung eines vorläufigen Kursplans für die nächsten drei Monate innerhalb der nächsten zwei Wochen.
-5. Abspeichern sensibler Daten in gehashter Form
+1. Integration einer sicheren Online-Zahlungsplattform bis zum Ende des nächsten Monats.
+2. Einrichtung einer digitalen Plattform zur Verwaltung von Mitarbeiterdaten bis zum Ende des nächsten Monats.
+3. Erstellung eines vorläufigen Kursplans für die nächsten drei Monate innerhalb der nächsten zwei Wochen.
+4. Abspeichern sensibler Daten in gehashter Form
 
 ## 2. Datenbankmodell
 ![](https://github.com/FS223/miniprojekt/blob/main/Datenmodell.png)
