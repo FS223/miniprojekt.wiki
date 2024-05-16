@@ -17,8 +17,7 @@ Das Fitnessstudio benötigt eine effiziente Verwaltungssoftware, um seine betrie
 ### Soll-Ziele:
 
 1. Sicherstellung, dass 95% der Kundendaten korrekt und vollständig erfasst und in der Datenbank verwaltet werden, bis zum Ende des laufenden Jahres.
-2. Automatisierung der Rechnungsstellung und Zahlungsabwicklung für mindestens 80% der Kunden bis zum Ende des laufenden Quartals.
-3. Jede Abteilung soll spezifische Rollen/Rechte auf der Datenbank haben
+2. Jede Abteilung soll spezifische Rollen/Rechte auf der Datenbank haben
 
 ### Kann-Ziele:
 
